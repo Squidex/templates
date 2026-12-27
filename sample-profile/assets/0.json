@@ -1,0 +1,214 @@
+{
+  "$schema": "./../__json/assets.json",
+  "assets": [
+    {
+      "id": "25f5c9f0-2b50-4683-b95c-3f04433bc52a",
+      "mimeType": "image/png",
+      "fileName": "university.png",
+      "fileHash": "EdYH+SLaoRQpdgytMJksz3CAz47MUv93MKCLfX1sj5w=",
+      "folderPath": "",
+      "slug": "university.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/small"
+      ],
+      "metadata": {
+        "pixelWidth": 320,
+        "pixelHeight": 320,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "2d77122f-1392-4025-89fb-7a4621757fa0",
+      "mimeType": "image/png",
+      "fileName": "portrait.png",
+      "fileHash": "Ecef3MYdNIfQ0c6Fo00zpKLv4eTvi6xZdIqMo7WNjOc=",
+      "folderPath": "",
+      "slug": "portrait.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/large"
+      ],
+      "metadata": {
+        "pixelWidth": 1024,
+        "pixelHeight": 1032,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "562dc23a-2a1f-4d59-bf22-82fe3f76001d",
+      "mimeType": "image/png",
+      "fileName": "weather.png",
+      "fileHash": "0XWYDL9zDT8QtUUVbB69+tmIOv3EJKjwgMPLEJvy52s=",
+      "folderPath": "",
+      "slug": "weather.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 915,
+        "pixelHeight": 708,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "56ed54a9-409f-470c-91a3-53946bc93195",
+      "mimeType": "image/png",
+      "fileName": "budget.png",
+      "fileHash": "CRZLt3EHp/r7mnHHbuyK9W6oZtteZxoLZrqULR9Y2OQ=",
+      "folderPath": "",
+      "slug": "budget.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 915,
+        "pixelHeight": 708,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "5cde1724-8b8a-4fc1-82c7-407ded21ec0c",
+      "mimeType": "image/png",
+      "fileName": "cover-api.png",
+      "fileHash": "Wlj8b0XRom5L7uRS+0gcJ65mD7/PZDRH+wB9Dh/7KMc=",
+      "folderPath": "",
+      "slug": "cover-api.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 752,
+        "pixelHeight": 952,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "74bc13dd-316d-4b5b-9f66-16ef0b1823d7",
+      "mimeType": "image/png",
+      "fileName": "cover-content.png",
+      "fileHash": "mDuKk/jXdNby74EMnswZsGgBPjCzmrD5kIOMUazJ5Tk=",
+      "folderPath": "",
+      "slug": "cover-content.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 752,
+        "pixelHeight": 952,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "75230741-7222-4d37-9dc5-42a63aa313aa",
+      "mimeType": "image/png",
+      "fileName": "brightline.png",
+      "fileHash": "dPnXQ2DuFBk6iFVPw0NMDPAYE4AARpDfkq8UOtGlXNE=",
+      "folderPath": "",
+      "slug": "brightline.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/small"
+      ],
+      "metadata": {
+        "pixelWidth": 320,
+        "pixelHeight": 320,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "7f9a447a-2823-416d-ad43-99ffadf400aa",
+      "mimeType": "image/png",
+      "fileName": "papercup.png",
+      "fileHash": "NZRpY90X/RDqXgZSeAiWaqle+r+ZKNyEZ89W1c4cu7c=",
+      "folderPath": "",
+      "slug": "papercup.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/small"
+      ],
+      "metadata": {
+        "pixelWidth": 320,
+        "pixelHeight": 320,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "8b42c802-cc91-4792-93d7-a0786c11c956",
+      "mimeType": "image/png",
+      "fileName": "trails.png",
+      "fileHash": "HI8vj1Ee6av524IH+bFEU6Omy84mizyfcJn/wbrg5fI=",
+      "folderPath": "",
+      "slug": "trails.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 915,
+        "pixelHeight": 708,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "984976c7-e35e-4cd8-a44f-f7748f4651d6",
+      "mimeType": "image/png",
+      "fileName": "recipes.png",
+      "fileHash": "8gZMhDjSyJhDoKjgypqwfVeUmAzGsYAerzrDzDhaJng=",
+      "folderPath": "",
+      "slug": "recipes.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "pixelWidth": 915,
+        "pixelHeight": 708,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "fa73d4a0-1920-4466-923c-625bb1442ba4",
+      "mimeType": "image/png",
+      "fileName": "northwind.png",
+      "fileHash": "HAJpUnlt9nJ4/FsDGLjTgg9hXE7wjkM2If5xlLE4UnQ=",
+      "folderPath": "",
+      "slug": "northwind.png",
+      "tags": [
+        "type/png",
+        "image",
+        "image/small"
+      ],
+      "metadata": {
+        "pixelWidth": 320,
+        "pixelHeight": 320,
+        "description": "PNG File"
+      },
+      "isProtected": false
+    }
+  ]
+}

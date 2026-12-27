@@ -1,0 +1,49 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "publications",
+      "data": {
+        "name": {
+          "iv": "Content without pages"
+        },
+        "cover": {
+          "iv": [
+            "74bc13dd-316d-4b5b-9f66-16ef0b1823d7"
+          ]
+        },
+        "description": {
+          "iv": "Why it helps to separate content from design, with examples from three projects."
+        },
+        "link": {
+          "iv": "https://squidex.io"
+        }
+      },
+      "id": "508da3e1-863f-422a-9f9d-d384bb021d79",
+      "status": "Published"
+    },
+    {
+      "schema": "publications",
+      "data": {
+        "name": {
+          "iv": "Small APIs for small teams"
+        },
+        "cover": {
+          "iv": [
+            "5cde1724-8b8a-4fc1-82c7-407ded21ec0c"
+          ]
+        },
+        "description": {
+          "iv": "How to design an API that two people can build and maintain."
+        },
+        "link": {
+          "iv": "https://squidex.io"
+        }
+      },
+      "id": "c90f67dc-bfba-40f2-862b-b50d49958e04",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "profile-demo",
+  "sourceUrl": "http://localhost:5000/"
+}

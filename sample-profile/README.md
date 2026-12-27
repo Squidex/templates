@@ -4,7 +4,8 @@ This sample demonstrates how to create a simple profile page.
 
 Source code for this sample is available under: 
 
-* [ASP.NET CORE Project](https://github.com/Squidex/squidex-samples/tree/master/csharp/Sample.Profile)
+* [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/nextjs)
+* [ASP.NET CORE Project](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-controller)
 
 Usage
 
@@ -27,15 +28,20 @@ sq sync in https://github.com/Squidex/templates.git/?folder=sample-profile
 
 ## Assets
 
-0 asset(s).
+11 asset(s).
 
 ## Contents
 
-1 content(s).
+19 content(s).
 
-| Schema | Counts |
-| ------ | ------ |
-| basics | 1      |
+| Schema       | Counts |
+| ------------ | ------ |
+| basics       | 1      |
+| education    | 2      |
+| experience   | 4      |
+| projects     | 4      |
+| publications | 2      |
+| skills       | 6      |
 
 ## Rules
 

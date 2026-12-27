@@ -1,0 +1,115 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "projects",
+      "data": {
+        "name": {
+          "iv": "Trail Finder"
+        },
+        "description": {
+          "iv": "Finds hikes near you that fit to the weather and the time you have."
+        },
+        "image": {
+          "iv": [
+            "8b42c802-cc91-4792-93d7-a0786c11c956"
+          ]
+        },
+        "label": {
+          "iv": "Open Source"
+        },
+        "link": {
+          "iv": "https://github.com/squidex"
+        },
+        "year": {
+          "iv": 2024
+        }
+      },
+      "id": "31913270-4442-48c3-aa20-920a4a6e52d3",
+      "status": "Published"
+    },
+    {
+      "schema": "projects",
+      "data": {
+        "name": {
+          "iv": "Five Plates"
+        },
+        "description": {
+          "iv": "Recipes for a whole week, with only one shopping list."
+        },
+        "image": {
+          "iv": [
+            "984976c7-e35e-4cd8-a44f-f7748f4651d6"
+          ]
+        },
+        "label": {
+          "iv": "Website"
+        },
+        "link": {
+          "iv": "https://squidex.io"
+        },
+        "year": {
+          "iv": 2021
+        }
+      },
+      "id": "3b1b226b-87a2-43ce-8ccd-c733e2744d69",
+      "status": "Published"
+    },
+    {
+      "schema": "projects",
+      "data": {
+        "name": {
+          "iv": "Small Budget"
+        },
+        "description": {
+          "iv": "A budget planner for people who do not like spreadsheets."
+        },
+        "image": {
+          "iv": [
+            "56ed54a9-409f-470c-91a3-53946bc93195"
+          ]
+        },
+        "label": {
+          "iv": "App"
+        },
+        "link": {
+          "iv": "https://squidex.io"
+        },
+        "year": {
+          "iv": 2023
+        }
+      },
+      "id": "5129a225-e2f5-461d-a6ee-066c4515ff52",
+      "status": "Published"
+    },
+    {
+      "schema": "projects",
+      "data": {
+        "name": {
+          "iv": "Umbrella"
+        },
+        "description": {
+          "iv": "Tells you every morning whether you need one. Nothing else."
+        },
+        "image": {
+          "iv": [
+            "562dc23a-2a1f-4d59-bf22-82fe3f76001d"
+          ]
+        },
+        "label": {
+          "iv": "Open Source"
+        },
+        "link": {
+          "iv": "https://github.com/squidex"
+        },
+        "year": {
+          "iv": 2019
+        }
+      },
+      "id": "a4cf9bc7-2a94-42d5-9222-186779f3c69f",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "profile-demo",
+  "sourceUrl": "http://localhost:5000/"
+}

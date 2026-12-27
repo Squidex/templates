@@ -1,0 +1,55 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "education",
+      "data": {
+        "degree": {
+          "iv": "Bachelor of Computer Science"
+        },
+        "school": {
+          "iv": "Lakeside University"
+        },
+        "logo": {
+          "iv": [
+            "25f5c9f0-2b50-4683-b95c-3f04433bc52a"
+          ]
+        },
+        "from": {
+          "iv": "2009-10-01T00:00:00Z"
+        },
+        "to": {
+          "iv": "2012-09-01T00:00:00Z"
+        }
+      },
+      "id": "89829ab7-63ca-43c6-947d-8aab3da5d9e0",
+      "status": "Published"
+    },
+    {
+      "schema": "education",
+      "data": {
+        "degree": {
+          "iv": "Master of Computer Science"
+        },
+        "school": {
+          "iv": "Lakeside University"
+        },
+        "logo": {
+          "iv": [
+            "25f5c9f0-2b50-4683-b95c-3f04433bc52a"
+          ]
+        },
+        "from": {
+          "iv": "2012-10-01T00:00:00Z"
+        },
+        "to": {
+          "iv": "2014-05-01T00:00:00Z"
+        }
+      },
+      "id": "bf1b65e2-6737-4ce6-b3b1-51d8d9baade5",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "profile-demo",
+  "sourceUrl": "http://localhost:5000/"
+}

@@ -12,10 +12,38 @@
         },
         "profession": {
           "iv": "Software Developer"
+        },
+        "image": {
+          "iv": [
+            "2d77122f-1392-4025-89fb-7a4621757fa0"
+          ]
+        },
+        "summary": {
+          "iv": "I build websites and apps that are easy to use and easy to maintain. I like small teams, clear code and long hikes."
+        },
+        "githubLink": {
+          "iv": "https://github.com/squidex"
+        },
+        "blogLink": {
+          "iv": "https://squidex.io/blog"
+        },
+        "twitterLink": {
+          "iv": "https://twitter.com"
+        },
+        "linkedInLink": {
+          "iv": "https://www.linkedin.com"
+        },
+        "emailAddress": {
+          "iv": "john.doe@example.com"
+        },
+        "legalTerms": {
+          "iv": "This is a sample website. John Doe, his projects and all companies on this page are fictional."
         }
       },
-      "id": "d9c20379-9d61-429f-9932-2cbb54b93e27",
+      "id": "667470e0-df54-4b6d-9803-81ea0e81cc2b",
       "status": "Published"
     }
-  ]
+  ],
+  "sourceApp": "profile-demo",
+  "sourceUrl": "http://localhost:5000/"
 }

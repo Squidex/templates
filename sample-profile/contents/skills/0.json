@@ -1,0 +1,85 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "SQL"
+        },
+        "experience": {
+          "iv": "Professional"
+        }
+      },
+      "id": "4f1253fb-4859-46ce-8339-6048e72febd0",
+      "status": "Published"
+    },
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "Rust"
+        },
+        "experience": {
+          "iv": "Beginner"
+        }
+      },
+      "id": "cbe4c15b-8589-4aa8-b43d-13e372499e58",
+      "status": "Published"
+    },
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "Docker"
+        },
+        "experience": {
+          "iv": "Advanced"
+        }
+      },
+      "id": "e077824d-b6c2-4272-bc6c-02b00e153167",
+      "status": "Published"
+    },
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "TypeScript"
+        },
+        "experience": {
+          "iv": "Expert"
+        }
+      },
+      "id": "3bf7a7d9-bf6d-4bdd-8b57-5520e04337fa",
+      "status": "Published"
+    },
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "React"
+        },
+        "experience": {
+          "iv": "Expert"
+        }
+      },
+      "id": "7fc3c88a-f002-48f9-9876-0d14c39a55d1",
+      "status": "Published"
+    },
+    {
+      "schema": "skills",
+      "data": {
+        "name": {
+          "iv": "C#"
+        },
+        "experience": {
+          "iv": "Professional"
+        }
+      },
+      "id": "970ca516-96ac-42fd-a779-0c02c22616b0",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "profile-demo",
+  "sourceUrl": "http://localhost:5000/"
+}
