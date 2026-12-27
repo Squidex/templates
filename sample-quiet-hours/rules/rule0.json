@@ -1,0 +1,39 @@
+{
+  "$schema": "./../__json/rule.json",
+  "isEnabled": false,
+  "name": "Update website",
+  "trigger": {
+    "triggerType": "ContentChanged",
+    "schemas": [
+      {
+        "schemaId": "authors"
+      },
+      {
+        "schemaId": "hotels"
+      },
+      {
+        "schemaId": "pages"
+      },
+      {
+        "schemaId": "posts"
+      }
+    ],
+    "handleAll": false
+  },
+  "flow": {
+    "initialStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e01",
+    "steps": {
+      "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e01": {
+        "step": {
+          "stepType": "Webhook",
+          "method": "POST",
+          "url": "http://localhost:3000/api/revalidate",
+          "payload": "{ \"schema\": \"$SCHEMA_NAME\" }",
+          "payloadType": "application/json",
+          "sharedSecret": "revalidate"
+        },
+        "ignoreError": false
+      }
+    }
+  }
+}

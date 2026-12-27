@@ -4,14 +4,17 @@ A complete website for a small, fictional hotel group with a journal, in English
 
 Source code for this sample is available under:
 
-* [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/quiet-hours/nextjs)
-* [Specification to build it with another framework](https://github.com/Squidex/squidex-samples/tree/master/starters/quiet-hours)
+* [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/nextjs)
+* [Specification to build it with another framework](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel)
 
 It contains
 
 * Hotels with photos, rooms, amenities, prices and locations.
 * A journal with authors, categories and posts that consist of sections.
-* Pages that editors build from sections: hero, text, quote, gallery, hotels and latest posts.
+* Pages that editors build from sections: hero, text, quote, gallery, photo with notes, hotels and latest posts.
+* Texts with hotels that editors insert with the content button.
+* A custom editor to place notes on a photo.
+* A rule to update the website after changes. It is disabled, because you have to enter the address of your website first.
 * Booking requests that are created by the form on the website.
 * A client `website` with a role that can read the content and create booking requests, but not read them.
 
@@ -28,7 +31,7 @@ sq config use <APP>
 sq sync in https://github.com/Squidex/templates.git/?folder=sample-quiet-hours
 ```
 
-The preview buttons open `http://localhost:3000`. Change the preview URLs of the schemas `hotels`, `pages` and `posts` when you publish the website.
+The preview buttons open `http://localhost:3000`. Change the preview URLs of the schemas `hotels`, `pages` and `posts`, the editor URL of the field `photo` in the schema `photo-notes` and the rule `Update website` when you publish the website.
 
 ## Photos
 
@@ -83,11 +86,15 @@ The photos are from [Unsplash](https://unsplash.com): Boxed Water Is Better (roo
 
 ## Rules
 
-0 rule(s).
+1 rule(s).
+
+| Name           | Trigger        | Action  |
+| -------------- | -------------- | ------- |
+| Update website | ContentChanged | Webhook |
 
 ## Schemas
 
-11 schema(s).
+12 schema(s).
 
 | Schema           | Type      | Fields |
 | ---------------- | --------- | ------ |
@@ -99,6 +106,7 @@ The photos are from [Unsplash](https://unsplash.com): Boxed Water Is Better (roo
 | hotels           | Default   | 10     |
 | latest-posts     | Component | 2      |
 | pages            | Default   | 5      |
+| photo-notes      | Component | 2      |
 | posts            | Default   | 8      |
 | quote            | Component | 2      |
 | text             | Component | 1      |

@@ -121,7 +121,8 @@
             "quote",
             "gallery",
             "hotel-list",
-            "latest-posts"
+            "latest-posts",
+            "photo-notes"
           ],
           "label": "Sections",
           "isRequired": false,

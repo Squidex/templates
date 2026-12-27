@@ -5,15 +5,15 @@
       "schema": "posts",
       "data": {
         "title": {
-          "en": "What the snow does to sound",
-          "de": "Was der Schnee mit dem Klang macht"
+          "en": "The first hour of the day",
+          "de": "Die erste Stunde des Tages"
         },
         "slug": {
-          "iv": "what-the-snow-does-to-sound"
+          "iv": "the-first-hour-of-the-day"
         },
         "summary": {
-          "en": "The first snow in Bregenz makes a quiet house even quieter.",
-          "de": "Der erste Schnee in Bregenz macht ein ruhiges Haus noch ruhiger."
+          "en": "At Stillwater, the pool belongs to the people who get up before the light does.",
+          "de": "In Stillwater gehört das Becken denen, die vor dem Licht aufstehen."
         },
         "cover": {
           "iv": [
@@ -29,27 +29,113 @@
           ]
         },
         "published": {
-          "iv": "2026-12-20T00:00:00Z"
+          "iv": "2026-11-28T00:00:00Z"
         },
         "body": {
           "en": [
             {
               "schemaId": "text",
-              "text": "<p>This post is a draft. You only see it in the preview.</p>",
+              "text": "<p>At six the hall of <a href=\"content:3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c\">Stillwater</a> is dark except for the water. Somebody has already folded the towels. You leave your shoes at the door and count your steps to the edge.</p><h2>No talking before eight</h2><p>The rule is written nowhere. New guests notice it within a minute, lower their voices and then stop talking altogether. By the third length you hear only your own breath.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "We never had to put up a sign. The room tells people what to do.",
+              "source": "Night porter, Stillwater",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "photo-notes",
+              "title": "Around the pool",
+              "photo": {
+                "image": "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+                "notes": [
+                  {
+                    "x": 72,
+                    "y": 40,
+                    "title": "The timber screen",
+                    "text": "It keeps the wind out and lets the morning in."
+                  },
+                  {
+                    "x": 36,
+                    "y": 88,
+                    "title": "The best seat",
+                    "text": "Taken from half past six."
+                  },
+                  {
+                    "x": 60,
+                    "y": 76,
+                    "title": "Twenty-nine degrees",
+                    "text": "Warm enough to stay in for the whole sunrise.",
+                    "hotel": {
+                      "id": "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c",
+                      "title": "Stillwater"
+                    }
+                  }
+                ]
+              },
+              "schemaName": "photo-notes"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>When the sun arrives</h2><p>In November it reaches the glass wall at about ten past eight. The timber outside turns orange, then the water does. That is when the kitchen starts the coffee, and the day may begin.</p><h2>Swim here</h2><p><a href=\"content:3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c\">Stillwater</a></p>",
               "schemaName": "text"
             }
           ],
           "de": [
             {
               "schemaId": "text",
-              "text": "<p>Dieser Beitrag ist ein Entwurf. Er ist nur in der Vorschau zu sehen.</p>",
+              "text": "<p>Um sechs ist die Halle von <a href=\"content:3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c\">Stillwater</a> dunkel, nur das Wasser leuchtet. Die Handtücher sind schon gefaltet. Man lässt die Schuhe an der Tür und zählt die Schritte bis zum Rand.</p><h2>Kein Wort vor acht</h2><p>Die Regel steht nirgends. Neue Gäste merken es nach einer Minute, werden leiser und sagen dann gar nichts mehr. Nach der dritten Bahn hört man nur noch den eigenen Atem.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "Wir mussten nie ein Schild aufhängen. Der Raum sagt den Leuten, was zu tun ist.",
+              "source": "Nachtportier, Stillwater",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "photo-notes",
+              "title": "Rund um das Becken",
+              "photo": {
+                "image": "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+                "notes": [
+                  {
+                    "x": 72,
+                    "y": 40,
+                    "title": "Die Holzwand",
+                    "text": "Sie hält den Wind ab und lässt den Morgen herein."
+                  },
+                  {
+                    "x": 36,
+                    "y": 88,
+                    "title": "Der beste Platz",
+                    "text": "Ab halb sieben besetzt."
+                  },
+                  {
+                    "x": 60,
+                    "y": 76,
+                    "title": "Neunundzwanzig Grad",
+                    "text": "Warm genug für den ganzen Sonnenaufgang.",
+                    "hotel": {
+                      "id": "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c",
+                      "title": "Stillwater"
+                    }
+                  }
+                ]
+              },
+              "schemaName": "photo-notes"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>Wenn die Sonne kommt</h2><p>Im November erreicht sie die Glaswand gegen zehn nach acht. Erst wird das Holz draußen orange, dann das Wasser. Dann setzt die Küche den Kaffee auf, und der Tag darf anfangen.</p><h2>Hier schwimmen</h2><p><a href=\"content:3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c\">Stillwater</a></p>",
               "schemaName": "text"
             }
           ]
         }
       },
-      "id": "cb9afa02-f1bc-4418-a537-bd39bae1e64e",
-      "status": "Draft"
+      "id": "5d96d11d-8f07-40c2-a570-44ba4327ec0a",
+      "status": "Published"
     },
     {
       "schema": "posts",
@@ -147,6 +233,56 @@
       "schema": "posts",
       "data": {
         "title": {
+          "en": "What the snow does to sound",
+          "de": "Was der Schnee mit dem Klang macht"
+        },
+        "slug": {
+          "iv": "what-the-snow-does-to-sound"
+        },
+        "summary": {
+          "en": "The first snow in Bregenz makes a quiet house even quieter.",
+          "de": "Der erste Schnee in Bregenz macht ein ruhiges Haus noch ruhiger."
+        },
+        "cover": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        },
+        "category": {
+          "iv": "places"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-12-20T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>This post is a draft. You only see it in the preview.</p>",
+              "schemaName": "text"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Dieser Beitrag ist ein Entwurf. Er ist nur in der Vorschau zu sehen.</p>",
+              "schemaName": "text"
+            }
+          ]
+        }
+      },
+      "id": "cb9afa02-f1bc-4418-a537-bd39bae1e64e",
+      "status": "Draft"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
           "en": "A slow walk through Southwark",
           "de": "Ein langsamer Spaziergang durch Southwark"
         },
@@ -207,112 +343,6 @@
         }
       },
       "id": "50f2ab13-63aa-44a9-8a5f-0275a225ecf3",
-      "status": "Published"
-    },
-    {
-      "schema": "posts",
-      "data": {
-        "title": {
-          "en": "The first hour of the day",
-          "de": "Die erste Stunde des Tages"
-        },
-        "slug": {
-          "iv": "the-first-hour-of-the-day"
-        },
-        "summary": {
-          "en": "At Stillwater, the pool belongs to the people who get up before the light does.",
-          "de": "In Stillwater gehört das Becken denen, die vor dem Licht aufstehen."
-        },
-        "cover": {
-          "iv": [
-            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
-          ]
-        },
-        "category": {
-          "iv": "places"
-        },
-        "author": {
-          "iv": [
-            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
-          ]
-        },
-        "published": {
-          "iv": "2026-11-28T00:00:00Z"
-        },
-        "body": {
-          "en": [
-            {
-              "schemaId": "text",
-              "text": "<p>At six the hall is dark except for the water. Somebody has already folded the towels. You leave your shoes at the door and count your steps to the edge.</p><h2>No talking before eight</h2><p>The rule is written nowhere. New guests notice it within a minute, lower their voices and then stop talking altogether. By the third length you hear only your own breath.</p>",
-              "schemaName": "text"
-            },
-            {
-              "schemaId": "quote",
-              "text": "We never had to put up a sign. The room tells people what to do.",
-              "source": "Night porter, Stillwater",
-              "schemaName": "quote"
-            },
-            {
-              "schemaId": "text",
-              "text": "<h2>When the sun arrives</h2><p>In November it reaches the glass wall at about ten past eight. The timber outside turns orange, then the water does. That is when the kitchen starts the coffee, and the day may begin.</p>",
-              "schemaName": "text"
-            },
-            {
-              "schemaId": "gallery",
-              "caption": "The pool and the hall next to it",
-              "images": [
-                "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
-                "6062309e-9b5d-48a3-96c1-475ec8cd403c"
-              ],
-              "schemaName": "gallery"
-            },
-            {
-              "schemaId": "hotel-list",
-              "title": "Swim here",
-              "hotels": [
-                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
-              ],
-              "schemaName": "hotel-list"
-            }
-          ],
-          "de": [
-            {
-              "schemaId": "text",
-              "text": "<p>Um sechs ist die Halle dunkel, nur das Wasser leuchtet. Die Handtücher sind schon gefaltet. Man lässt die Schuhe an der Tür und zählt die Schritte bis zum Rand.</p><h2>Kein Wort vor acht</h2><p>Die Regel steht nirgends. Neue Gäste merken es nach einer Minute, werden leiser und sagen dann gar nichts mehr. Nach der dritten Bahn hört man nur noch den eigenen Atem.</p>",
-              "schemaName": "text"
-            },
-            {
-              "schemaId": "quote",
-              "text": "Wir mussten nie ein Schild aufhängen. Der Raum sagt den Leuten, was zu tun ist.",
-              "source": "Nachtportier, Stillwater",
-              "schemaName": "quote"
-            },
-            {
-              "schemaId": "text",
-              "text": "<h2>Wenn die Sonne kommt</h2><p>Im November erreicht sie die Glaswand gegen zehn nach acht. Erst wird das Holz draußen orange, dann das Wasser. Dann setzt die Küche den Kaffee auf, und der Tag darf anfangen.</p>",
-              "schemaName": "text"
-            },
-            {
-              "schemaId": "gallery",
-              "caption": "Das Becken und die Halle daneben",
-              "images": [
-                "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
-                "6062309e-9b5d-48a3-96c1-475ec8cd403c"
-              ],
-              "schemaName": "gallery"
-            },
-            {
-              "schemaId": "hotel-list",
-              "title": "Hier schwimmen",
-              "hotels": [
-                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
-              ],
-              "schemaName": "hotel-list"
-            }
-          ]
-        }
-      },
-      "id": "5d96d11d-8f07-40c2-a570-44ba4327ec0a",
       "status": "Published"
     },
     {

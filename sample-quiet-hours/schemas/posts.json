@@ -193,7 +193,8 @@
             "text",
             "quote",
             "gallery",
-            "hotel-list"
+            "hotel-list",
+            "photo-notes"
           ],
           "label": "Body",
           "isRequired": false,

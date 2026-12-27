@@ -4,7 +4,7 @@ This sample demonstrates how to embed contents in markdown.
 
 Source code for this sample is available under: 
 
-* [React](https://github.com/Squidex/squidex-samples/tree/master/jscript/react/sample-hotels)
+* [React](https://github.com/Squidex/squidex-samples/tree/master/old/react/sample-hotels)
 
 Usage
 

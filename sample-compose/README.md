@@ -4,7 +4,7 @@ This sample demonstrates how to use React-Page with Squidex
 
 Source code for this sample is available under: 
 
-* [React](https://github.com/Squidex/squidex-samples/tree/master/jscript/react/sample-compose)
+* [React](https://github.com/Squidex/squidex-samples/tree/master/old/react/sample-compose)
 
 Usage
 

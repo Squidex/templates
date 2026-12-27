@@ -19,13 +19,17 @@
         "partitioning": "invariant",
         "properties": {
           "fieldType": "String",
+          "schemaIds": [
+            "hotels"
+          ],
           "isUnique": false,
-          "isEmbeddable": false,
+          "isEmbeddable": true,
           "inlineEditable": false,
           "createEnum": false,
           "contentType": "Unspecified",
           "editor": "RichText",
           "label": "Text",
+          "hints": "Use the content button to insert a hotel. A hotel in its own paragraph is shown as a card.",
           "isRequired": true,
           "isRequiredOnPublish": false,
           "isHalfWidth": false,
