@@ -1,6 +1,13 @@
 {
   "$schema": "./__json/app.json",
   "clients": {
+    "browser": {
+      "role": "Browser",
+      "name": "Browser",
+      "allowAnonymous": true,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    },
     "default": {
       "role": "Owner",
       "name": "default",
@@ -17,6 +24,16 @@
     }
   },
   "roles": {
+    "Browser": {
+      "permissions": [
+        "contents.authors.read",
+        "contents.hotels.read",
+        "contents.pages.read",
+        "contents.posts.read",
+        "contents.booking-requests.create"
+      ],
+      "properties": {}
+    },
     "Website": {
       "permissions": [
         "contents.authors.read",

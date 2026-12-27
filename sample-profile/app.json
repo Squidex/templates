@@ -1,0 +1,58 @@
+{
+  "$schema": "./__json/app.json",
+  "clients": {
+    "browser": {
+      "role": "Browser",
+      "name": "Browser",
+      "allowAnonymous": true,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    },
+    "default": {
+      "role": "Owner",
+      "name": "default",
+      "allowAnonymous": false,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    },
+    "website": {
+      "role": "Website",
+      "name": "Website",
+      "allowAnonymous": false,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    }
+  },
+  "roles": {
+    "Browser": {
+      "permissions": [
+        "contents.basics.read",
+        "contents.education.read",
+        "contents.experience.read",
+        "contents.projects.read",
+        "contents.publications.read",
+        "contents.skills.read"
+      ],
+      "properties": {}
+    },
+    "Website": {
+      "permissions": [
+        "contents.basics.read",
+        "contents.education.read",
+        "contents.experience.read",
+        "contents.projects.read",
+        "contents.publications.read",
+        "contents.skills.read"
+      ],
+      "properties": {}
+    }
+  },
+  "languages": {
+    "en": {
+      "isMaster": true,
+      "isOptional": false,
+      "fallback": []
+    }
+  },
+  "contributors": {}
+}

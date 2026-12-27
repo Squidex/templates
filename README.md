@@ -16,8 +16,8 @@ Just click one of the following links to navigate to the templates and to get in
 
 > IMPORTANT: The samples are based on the official CLI, which can be downloaded from the following link:  [Download CLI](https://github.com/Squidex/squidex-samples/releases).
 
-* [Starter Hotel Website](sample-quiet-hours/README.md): Create a complete hotel website with a journal, booking requests and two languages with a sample for Next.js.
-* [Starter Profile](sample-profile/README.md): Create a simple profile page with samples for Next.js and ASP.NET Core.
+* [Starter Hotel Website](sample-quiet-hours/README.md): Create a complete hotel website with a journal, booking requests and two languages with samples for Next.js, React, Angular, Vue and ASP.NET Core.
+* [Starter Profile](sample-profile/README.md): Create a simple profile page with samples for Next.js, React, Angular, Vue and ASP.NET Core.
 
 ## How to create a new template?
 

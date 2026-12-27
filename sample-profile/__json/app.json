@@ -1,0 +1,396 @@
+{
+  "title": "AppModel",
+  "type": "object",
+  "required": [
+    "clients",
+    "roles",
+    "languages",
+    "contributors"
+  ],
+  "properties": {
+    "label": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "description": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "clients": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/AppClientModel"
+      }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/AppRoleModel"
+      }
+    },
+    "languages": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/UpdateLanguageDto"
+      }
+    },
+    "contributors": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/AppContributorModel"
+      }
+    },
+    "partitions": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "additionalProperties": {
+        "$ref": "#/definitions/UpdateAppPartitionDto"
+      }
+    },
+    "settings": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/definitions/UpdateAppSettingsDto"
+        }
+      ]
+    },
+    "assetScripts": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/definitions/AssetScriptsModel"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "AppClientModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role"
+      ],
+      "properties": {
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "allowAnonymous": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "apiCallsLimit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64"
+        },
+        "apiTrafficLimit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64"
+        }
+      }
+    },
+    "AppRoleModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "permissions"
+      ],
+      "properties": {
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "properties": {
+          "type": [
+            "null",
+            "object"
+          ],
+          "additionalProperties": {}
+        }
+      }
+    },
+    "UpdateLanguageDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "isMaster": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Set the value to true to make the language the master."
+        },
+        "isOptional": {
+          "type": "boolean",
+          "description": "Set the value to true to make the language optional."
+        },
+        "fallback": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional fallback languages.",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "AppContributorModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role"
+      ],
+      "properties": {
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "UpdateAppPartitionDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The optional display name of the partition."
+        },
+        "dimensions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The dimensions, ordered by priority. At most one dimension can be the language.",
+          "items": {
+            "$ref": "#/definitions/AppPartitionDimensionDto"
+          }
+        }
+      }
+    },
+    "AppPartitionDimensionDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "description": "The key of the dimension, which is used in the content data.",
+          "minLength": 1
+        },
+        "name": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The optional display name of the dimension."
+        },
+        "isLanguage": {
+          "type": "boolean",
+          "description": "True, if the dimension is the language. Its values are the languages of the app."
+        },
+        "values": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The allowed values of the dimension. Not used for the language dimension.",
+          "items": {
+            "$ref": "#/definitions/AppPartitionValueDto"
+          }
+        }
+      }
+    },
+    "AppPartitionValueDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "description": "The key of the value, which is used in the content data.",
+          "minLength": 1
+        },
+        "name": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The optional display name of the value."
+        },
+        "fallback": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The keys of other values of the same dimension, which are used when the value has no content.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "isMaster": {
+          "type": "boolean",
+          "description": "Indicates whether the value is the master value, which is used after the fallbacks of the other values."
+        }
+      }
+    },
+    "UpdateAppSettingsDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "patterns",
+        "editors"
+      ],
+      "properties": {
+        "patterns": {
+          "type": "array",
+          "description": "The configured app patterns.",
+          "items": {
+            "$ref": "#/definitions/PatternDto"
+          }
+        },
+        "editors": {
+          "type": "array",
+          "description": "The configured UI editors.",
+          "items": {
+            "$ref": "#/definitions/EditorDto"
+          }
+        },
+        "hideScheduler": {
+          "type": "boolean",
+          "description": "Hide the scheduler for content items."
+        },
+        "hideDateTimeModeButton": {
+          "type": "boolean",
+          "description": "Hide the datetime mode button."
+        }
+      }
+    },
+    "PatternDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "regex"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the suggestion."
+        },
+        "regex": {
+          "type": "string",
+          "description": "The regex pattern."
+        },
+        "message": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The regex message."
+        }
+      }
+    },
+    "EditorDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the editor."
+        },
+        "url": {
+          "type": "string",
+          "description": "The url to the editor."
+        }
+      }
+    },
+    "AssetScriptsModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "queryPre": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "create": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "update": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "annotate": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "move": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "delete": {
+          "type": [
+            "null",
+            "string"
+          ]
+        }
+      }
+    }
+  }
+}

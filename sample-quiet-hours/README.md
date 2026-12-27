@@ -5,6 +5,11 @@ A complete website for a small, fictional hotel group with a journal, in English
 Source code for this sample is available under:
 
 * [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/nextjs)
+* [React](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/react)
+* [Angular](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/angular)
+* [Vue](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/vue)
+* [ASP.NET Core MVC](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-controller)
+* [ASP.NET Core Razor Pages](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-pages)
 * [Specification to build it with another framework](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel)
 
 It contains
@@ -16,7 +21,8 @@ It contains
 * A custom editor to place notes on a photo.
 * A rule to update the website after changes. It is disabled, because you have to enter the address of your website first.
 * Booking requests that are created by the form on the website.
-* A client `website` with a role that can read the content and create booking requests, but not read them.
+* A client `website` for websites with a server. Its role can read the content and create booking requests, but not read them.
+* A client `browser` with the same permissions and anonymous access for React, Angular and Vue. Everybody can use it and also read drafts, so turn off the anonymous access if you do not need it.
 
 Usage
 
@@ -41,19 +47,21 @@ The photos are from [Unsplash](https://unsplash.com): Boxed Water Is Better (roo
 
 ### Clients
 
-2 client(s).
+3 client(s).
 
 | Name    | Label   | Role    |
 | ------- | ------- | ------- |
+| browser | Browser | Browser |
 | default | default | Owner   |
 | website | Website | Website |
 
 ### Roles
 
-1 role(s).
+2 role(s).
 
 | Name    | Permissions |
 | ------- | ----------- |
+| Browser | 5           |
 | Website | 5           |
 
 ### Languages

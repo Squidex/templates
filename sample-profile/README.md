@@ -1,11 +1,17 @@
-# Export 2/28/2022 6:03:51 PM
+# Profile
 
 This sample demonstrates how to create a simple profile page. 
 
 Source code for this sample is available under: 
 
 * [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/nextjs)
-* [ASP.NET CORE Project](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-controller)
+* [React](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/react)
+* [Angular](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/angular)
+* [Vue](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/vue)
+* [ASP.NET Core MVC](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-controller)
+* [ASP.NET Core Razor Pages](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-pages)
+
+The client `website` is for websites with a server and can only read the content. The client `browser` has the same permissions and anonymous access, because React, Angular and Vue load the content directly from the browser. Everybody can use it and also read drafts, so turn off the anonymous access if you do not need it.
 
 Usage
 
@@ -21,6 +27,33 @@ sq sync in https://github.com/Squidex/templates.git/?folder=sample-profile
 ```
 
 ## App
+
+### Clients
+
+3 client(s).
+
+| Name    | Label   | Role    |
+| ------- | ------- | ------- |
+| browser | Browser | Browser |
+| default | default | Owner   |
+| website | Website | Website |
+
+### Roles
+
+2 role(s).
+
+| Name    | Permissions |
+| ------- | ----------- |
+| Browser | 6           |
+| Website | 6           |
+
+### Languages
+
+1 language(s).
+
+| Code | Master |
+| ---- | ------ |
+| en   | y      |
 
 ## AssetFolders
 
