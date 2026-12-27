@@ -10,6 +10,10 @@ Source code for this sample is available under:
 * [Vue](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/vue)
 * [ASP.NET Core MVC](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-controller)
 * [ASP.NET Core Razor Pages](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-pages)
+* [Go](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/go)
+* [Java](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/java)
+* [PHP](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/php)
+* [Python](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/python)
 * [Specification to build it with another framework](https://github.com/Squidex/squidex-samples/tree/master/starters/hotel)
 
 It contains

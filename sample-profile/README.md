@@ -10,6 +10,10 @@ Source code for this sample is available under:
 * [Vue](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/vue)
 * [ASP.NET Core MVC](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-controller)
 * [ASP.NET Core Razor Pages](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-pages)
+* [Go](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/go)
+* [Java](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/java)
+* [PHP](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/php)
+* [Python](https://github.com/Squidex/squidex-samples/tree/master/starters/profile/python)
 
 The client `website` is for websites with a server and can only read the content. The client `browser` has the same permissions and anonymous access, because React, Angular and Vue load the content directly from the browser. Everybody can use it and also read drafts, so turn off the anonymous access if you do not need it.
 
