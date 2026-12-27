@@ -1,0 +1,158 @@
+{
+  "$schema": "./../__json/schema.json",
+  "schema": {
+    "noFieldDeletion": false,
+    "noFieldRecreation": false,
+    "properties": {
+      "label": "Offers",
+      "validateOnPublish": false
+    },
+    "scripts": {},
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fieldsInLists": [
+      "data.title",
+      "data.discount",
+      "data.validFrom",
+      "data.validTo",
+      "status"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Input",
+          "label": "Title",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "text",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "TextArea",
+          "label": "Text",
+          "maxLength": 300,
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "discount",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Number",
+          "isUnique": false,
+          "inlineEditable": false,
+          "editor": "Input",
+          "label": "Discount",
+          "minValue": 1,
+          "maxValue": 100,
+          "hints": "In percent.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "validFrom",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "DateTime",
+          "editor": "Date",
+          "label": "Valid from",
+          "hints": "The website shows the offer from this day on.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "validTo",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "DateTime",
+          "editor": "Date",
+          "label": "Valid to",
+          "hints": "The last day of the offer. Empty if it does not end.",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "hotels",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": false,
+          "mustBePublished": false,
+          "editor": "List",
+          "schemaIds": [
+            "hotels"
+          ],
+          "label": "Hotels",
+          "minItems": 1,
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      }
+    ],
+    "previewUrls": {},
+    "fieldRules": [],
+    "isPublished": true
+  },
+  "indexes": [],
+  "name": "offers",
+  "isSingleton": false,
+  "schemaType": "Default"
+}

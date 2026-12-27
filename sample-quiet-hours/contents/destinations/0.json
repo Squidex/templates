@@ -1,0 +1,225 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "Europe",
+          "de": "Europa"
+        },
+        "slug": {
+          "iv": "europe"
+        },
+        "parent": {
+          "iv": []
+        },
+        "summary": {
+          "en": "Two houses, one by a lake and one by a river.",
+          "de": "Zwei Häuser, eines am See und eines am Fluss."
+        },
+        "photo": {
+          "iv": [
+            "6062309e-9b5d-48a3-96c1-475ec8cd403c"
+          ]
+        }
+      },
+      "id": "d942e21c-19c6-4a05-8925-ec79f1d5785d",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "Austria",
+          "de": "Österreich"
+        },
+        "slug": {
+          "iv": "austria"
+        },
+        "parent": {
+          "iv": [
+            "d942e21c-19c6-4a05-8925-ec79f1d5785d"
+          ]
+        },
+        "summary": {
+          "en": "Mountains, lakes and people who take silence seriously.",
+          "de": "Berge, Seen und Menschen, die Stille ernst nehmen."
+        },
+        "photo": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        }
+      },
+      "id": "30862403-e1eb-4089-8d16-438e77eed37a",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "Bregenz",
+          "de": "Bregenz"
+        },
+        "slug": {
+          "iv": "bregenz"
+        },
+        "parent": {
+          "iv": [
+            "30862403-e1eb-4089-8d16-438e77eed37a"
+          ]
+        },
+        "summary": {
+          "en": "A small town between Lake Constance and the first mountains.",
+          "de": "Eine kleine Stadt zwischen dem Bodensee und den ersten Bergen."
+        },
+        "photo": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        }
+      },
+      "id": "483fb113-71c1-4302-883b-3145a0abc60a",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "England",
+          "de": "England"
+        },
+        "slug": {
+          "iv": "england"
+        },
+        "parent": {
+          "iv": [
+            "d942e21c-19c6-4a05-8925-ec79f1d5785d"
+          ]
+        },
+        "summary": {
+          "en": "Old workshops, long walks and good tea.",
+          "de": "Alte Werkstätten, lange Spaziergänge und guter Tee."
+        },
+        "photo": {
+          "iv": [
+            "2379d616-c9c5-44d2-a149-bcf17ea4371f"
+          ]
+        }
+      },
+      "id": "6d456cad-1049-4a79-8b77-b9d3b5c8222c",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "London",
+          "de": "London"
+        },
+        "slug": {
+          "iv": "london"
+        },
+        "parent": {
+          "iv": [
+            "6d456cad-1049-4a79-8b77-b9d3b5c8222c"
+          ]
+        },
+        "summary": {
+          "en": "Quieter than you think, if you know the right streets.",
+          "de": "Ruhiger als gedacht, wenn man die richtigen Straßen kennt."
+        },
+        "photo": {
+          "iv": [
+            "2379d616-c9c5-44d2-a149-bcf17ea4371f"
+          ]
+        }
+      },
+      "id": "ef43af0f-d5e7-4f0a-8f5d-a9b090eae0a5",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "North America",
+          "de": "Nordamerika"
+        },
+        "slug": {
+          "iv": "north-america"
+        },
+        "parent": {
+          "iv": []
+        },
+        "summary": {
+          "en": "One house, far away from the next road.",
+          "de": "Ein Haus, weit weg von der nächsten Straße."
+        },
+        "photo": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        }
+      },
+      "id": "96164293-d877-4c49-8191-dc940652f6bb",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "Mexico",
+          "de": "Mexiko"
+        },
+        "slug": {
+          "iv": "mexico"
+        },
+        "parent": {
+          "iv": [
+            "96164293-d877-4c49-8191-dc940652f6bb"
+          ]
+        },
+        "summary": {
+          "en": "Dry hills, vineyards and an ocean that keeps the evenings cool.",
+          "de": "Trockene Hügel, Weinberge und ein Ozean, der die Abende kühl hält."
+        },
+        "photo": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        }
+      },
+      "id": "504341b5-a36d-4c02-862e-44cb60a7f015",
+      "status": "Published"
+    },
+    {
+      "schema": "destinations",
+      "data": {
+        "name": {
+          "en": "Valle de Guadalupe",
+          "de": "Valle de Guadalupe"
+        },
+        "slug": {
+          "iv": "valle-de-guadalupe"
+        },
+        "parent": {
+          "iv": [
+            "504341b5-a36d-4c02-862e-44cb60a7f015"
+          ]
+        },
+        "summary": {
+          "en": "A valley of vineyards, two hours south of the border.",
+          "de": "Ein Tal voller Weinberge, zwei Stunden südlich der Grenze."
+        },
+        "photo": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        }
+      },
+      "id": "96f68e3a-ad6e-46c0-85d1-52961e5f98b4",
+      "status": "Published"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "./../__json/schema.json",
+  "schema": {
+    "noFieldDeletion": false,
+    "noFieldRecreation": false,
+    "properties": {
+      "label": "Destinations",
+      "hints": "A tree of places, for example Europe, Austria and Bregenz.",
+      "validateOnPublish": false
+    },
+    "scripts": {},
+    "fieldsInReferences": [
+      "data.name"
+    ],
+    "fieldsInLists": [
+      "data.name",
+      "data.parent",
+      "status"
+    ],
+    "fields": [
+      {
+        "name": "name",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Input",
+          "label": "Name",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "slug",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": true,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Slug",
+          "label": "Slug",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only.",
+          "hints": "Part of the address. The same for all languages.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "parent",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": true,
+          "mustBePublished": false,
+          "editor": "Dropdown",
+          "schemaIds": [
+            "destinations"
+          ],
+          "label": "Part of",
+          "maxItems": 1,
+          "hints": "Empty for continents.",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "summary",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "TextArea",
+          "label": "Summary",
+          "maxLength": 200,
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "photo",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Assets",
+          "previewMode": "ImageAndFileName",
+          "expectedType": "Image",
+          "resolveFirst": true,
+          "mustBeImage": true,
+          "resolveImage": true,
+          "allowDuplicates": false,
+          "label": "Photo",
+          "maxItems": 1,
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      }
+    ],
+    "previewUrls": {
+      "Website": "http://localhost:3000/api/preview?secret=preview&path=/en/destinations/${data.slug.iv}"
+    },
+    "fieldRules": [],
+    "isPublished": true
+  },
+  "indexes": [],
+  "name": "destinations",
+  "isSingleton": false,
+  "schemaType": "Default"
+}

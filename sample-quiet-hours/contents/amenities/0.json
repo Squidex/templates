@@ -1,0 +1,89 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Breakfast",
+          "de": "Frühstück"
+        },
+        "slug": {
+          "iv": "breakfast"
+        }
+      },
+      "id": "5f339025-682a-46b6-83a0-4944ed6cb003",
+      "status": "Published"
+    },
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Dogs welcome",
+          "de": "Hunde willkommen"
+        },
+        "slug": {
+          "iv": "dogs"
+        }
+      },
+      "id": "c7d8b391-8267-479c-87d6-356c77839ce4",
+      "status": "Published"
+    },
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Parking",
+          "de": "Parkplatz"
+        },
+        "slug": {
+          "iv": "parking"
+        }
+      },
+      "id": "0798c651-3233-4ff3-8566-b72bd816797c",
+      "status": "Published"
+    },
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Pool",
+          "de": "Pool"
+        },
+        "slug": {
+          "iv": "pool"
+        }
+      },
+      "id": "2acb5b93-5556-44ab-8cf5-c07c5111cb63",
+      "status": "Published"
+    },
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Restaurant",
+          "de": "Restaurant"
+        },
+        "slug": {
+          "iv": "restaurant"
+        }
+      },
+      "id": "7bce23b3-b979-40b4-8011-2ae99e62cce5",
+      "status": "Published"
+    },
+    {
+      "schema": "amenities",
+      "data": {
+        "name": {
+          "en": "Sauna",
+          "de": "Sauna"
+        },
+        "slug": {
+          "iv": "sauna"
+        }
+      },
+      "id": "62a59ecf-2d79-42f7-8269-d0436af3e7e6",
+      "status": "Published"
+    }
+  ]
+}

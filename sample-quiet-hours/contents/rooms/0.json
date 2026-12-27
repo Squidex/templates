@@ -1,0 +1,347 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Small room",
+          "de": "Kleines Zimmer"
+        },
+        "slug": {
+          "iv": "small-room"
+        },
+        "hotel": {
+          "iv": [
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        },
+        "description": {
+          "en": "<p>A bed, a desk and a window that opens. The room for people who are out all day and want to sleep well.</p>",
+          "de": "<p>Ein Bett, ein Schreibtisch und ein Fenster, das sich öffnen lässt. Das Zimmer für alle, die den ganzen Tag unterwegs sind und gut schlafen wollen.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "f932512c-d747-4264-9af9-df5fc0c2acd0"
+          ]
+        },
+        "size": {
+          "iv": 16
+        },
+        "guests": {
+          "iv": 1
+        },
+        "price": {
+          "iv": 165
+        }
+      },
+      "id": "8579baa6-9075-4221-8db9-847c1702c59d",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Window room",
+          "de": "Fensterzimmer"
+        },
+        "slug": {
+          "iv": "window-room"
+        },
+        "hotel": {
+          "iv": [
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        },
+        "description": {
+          "en": "<p>The steel window goes from the floor to the ceiling. The seat in front of it is the reason why guests come back.</p>",
+          "de": "<p>Das Stahlfenster reicht vom Boden bis zur Decke. Wegen der Bank davor kommen Gäste wieder.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "2379d616-c9c5-44d2-a149-bcf17ea4371f"
+          ]
+        },
+        "size": {
+          "iv": 24
+        },
+        "guests": {
+          "iv": 2
+        },
+        "price": {
+          "iv": 220
+        }
+      },
+      "id": "7dc11ee2-aa60-4fe4-8f97-4b5bfdc573b9",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Studio",
+          "de": "Studio"
+        },
+        "slug": {
+          "iv": "studio"
+        },
+        "hotel": {
+          "iv": [
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        },
+        "description": {
+          "en": "<p>Two rooms and a small kitchen under the old roof. Made for longer stays.</p>",
+          "de": "<p>Zwei Räume und eine kleine Küche unter dem alten Dach. Gemacht für längere Aufenthalte.</p>"
+        },
+        "photos": {
+          "iv": [
+            "f932512c-d747-4264-9af9-df5fc0c2acd0",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "size": {
+          "iv": 38
+        },
+        "guests": {
+          "iv": 3
+        },
+        "price": {
+          "iv": 310
+        }
+      },
+      "id": "ecac80a0-ab2b-4b4a-81d1-6dd80ceb17c2",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Quiet room",
+          "de": "Ruhiges Zimmer"
+        },
+        "slug": {
+          "iv": "quiet-room"
+        },
+        "hotel": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        },
+        "description": {
+          "en": "<p>On the side of the garden, with thick walls and a heavy door. You hear nothing, and that is the point.</p>",
+          "de": "<p>Zur Gartenseite, mit dicken Wänden und einer schweren Tür. Man hört nichts, und genau darum geht es.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "6062309e-9b5d-48a3-96c1-475ec8cd403c"
+          ]
+        },
+        "size": {
+          "iv": 22
+        },
+        "guests": {
+          "iv": 2
+        },
+        "price": {
+          "iv": 190
+        }
+      },
+      "id": "a479ff1a-adc5-43df-8084-e60e29def430",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Garden room",
+          "de": "Gartenzimmer"
+        },
+        "slug": {
+          "iv": "garden-room"
+        },
+        "hotel": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        },
+        "description": {
+          "en": "<p>A little larger, with two chairs at the window and a view of the birches.</p>",
+          "de": "<p>Etwas größer, mit zwei Sesseln am Fenster und Blick auf die Birken.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        },
+        "size": {
+          "iv": 30
+        },
+        "guests": {
+          "iv": 2
+        },
+        "price": {
+          "iv": 240
+        }
+      },
+      "id": "1bb474b5-414c-475b-8fac-9891fdf91b99",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Bath suite",
+          "de": "Badesuite"
+        },
+        "slug": {
+          "iv": "bath-suite"
+        },
+        "hotel": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        },
+        "description": {
+          "en": "<p>The bath stands in the middle of the room. Your own stairs lead down to the pool.</p>",
+          "de": "<p>Die Wanne steht mitten im Raum. Eine eigene Treppe führt hinunter zum Becken.</p>"
+        },
+        "photos": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "size": {
+          "iv": 46
+        },
+        "guests": {
+          "iv": 4
+        },
+        "price": {
+          "iv": 395
+        }
+      },
+      "id": "66c917dc-d042-41d1-80ae-200afb41986b",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Hillside cabin",
+          "de": "Hütte am Hang"
+        },
+        "slug": {
+          "iv": "hillside-cabin"
+        },
+        "hotel": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        },
+        "description": {
+          "en": "<p>One room, one deck and one wood stove. The next cabin is forty steps away.</p>",
+          "de": "<p>Ein Raum, eine Terrasse und ein Holzofen. Die nächste Hütte ist vierzig Schritte entfernt.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        },
+        "size": {
+          "iv": 28
+        },
+        "guests": {
+          "iv": 2
+        },
+        "price": {
+          "iv": 210
+        }
+      },
+      "id": "1f29c357-562f-41bc-8e29-a114a75ae1f9",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Corner cabin",
+          "de": "Eckhütte"
+        },
+        "slug": {
+          "iv": "corner-cabin"
+        },
+        "hotel": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        },
+        "description": {
+          "en": "<p>At the end of the path, with windows to two sides. The sun wakes you up and says good night.</p>",
+          "de": "<p>Am Ende des Weges, mit Fenstern nach zwei Seiten. Die Sonne weckt dich und sagt gute Nacht.</p>"
+        },
+        "photos": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "size": {
+          "iv": 34
+        },
+        "guests": {
+          "iv": 3
+        },
+        "price": {
+          "iv": 265
+        }
+      },
+      "id": "791763eb-7354-4e33-87d3-9cfeab2863c5",
+      "status": "Published"
+    },
+    {
+      "schema": "rooms",
+      "data": {
+        "name": {
+          "en": "Family cabin",
+          "de": "Familienhütte"
+        },
+        "slug": {
+          "iv": "family-cabin"
+        },
+        "hotel": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        },
+        "description": {
+          "en": "<p>Two bedrooms, a long table and enough space to be quiet together.</p>",
+          "de": "<p>Zwei Schlafzimmer, ein langer Tisch und genug Platz, um gemeinsam still zu sein.</p>"
+        },
+        "photos": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a",
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        },
+        "size": {
+          "iv": 52
+        },
+        "guests": {
+          "iv": 5
+        },
+        "price": {
+          "iv": 380
+        }
+      },
+      "id": "5a8affb0-85d2-4380-8f68-58f64f2f6586",
+      "status": "Published"
+    }
+  ]
+}

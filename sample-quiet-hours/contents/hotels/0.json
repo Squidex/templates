@@ -14,6 +14,11 @@
           "en": "London, England",
           "de": "London, England"
         },
+        "destination": {
+          "iv": [
+            "ef43af0f-d5e7-4f0a-8f5d-a9b090eae0a5"
+          ]
+        },
         "summary": {
           "en": "A former print works with tall windows, pale timber and a lounge you will want to work in.",
           "de": "Eine ehemalige Druckerei mit hohen Fenstern, hellem Holz und einer Lounge, in der man gern arbeitet."
@@ -40,34 +45,12 @@
         },
         "amenities": {
           "iv": [
-            "breakfast",
-            "dogs"
+            "5f339025-682a-46b6-83a0-4944ed6cb003",
+            "c7d8b391-8267-479c-87d6-356c77839ce4"
           ]
         },
-        "rooms": {
-          "iv": [
-            {
-              "nameEn": "Small room",
-              "nameDe": "Kleines Zimmer",
-              "size": 16,
-              "guests": 1,
-              "price": 165
-            },
-            {
-              "nameEn": "Window room",
-              "nameDe": "Fensterzimmer",
-              "size": 24,
-              "guests": 2,
-              "price": 220
-            },
-            {
-              "nameEn": "Studio",
-              "nameDe": "Studio",
-              "size": 38,
-              "guests": 3,
-              "price": 310
-            }
-          ]
+        "translate": {
+          "iv": false
         }
       },
       "id": "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
@@ -85,6 +68,11 @@
         "place": {
           "en": "Bregenz, Austria",
           "de": "Bregenz, Österreich"
+        },
+        "destination": {
+          "iv": [
+            "483fb113-71c1-4302-883b-3145a0abc60a"
+          ]
         },
         "summary": {
           "en": "A bath house first and a hotel second. The pool opens at six and nobody talks before eight.",
@@ -112,37 +100,15 @@
         },
         "amenities": {
           "iv": [
-            "breakfast",
-            "parking",
-            "pool",
-            "restaurant",
-            "sauna"
+            "5f339025-682a-46b6-83a0-4944ed6cb003",
+            "0798c651-3233-4ff3-8566-b72bd816797c",
+            "2acb5b93-5556-44ab-8cf5-c07c5111cb63",
+            "7bce23b3-b979-40b4-8011-2ae99e62cce5",
+            "62a59ecf-2d79-42f7-8269-d0436af3e7e6"
           ]
         },
-        "rooms": {
-          "iv": [
-            {
-              "nameEn": "Quiet room",
-              "nameDe": "Ruhiges Zimmer",
-              "size": 22,
-              "guests": 2,
-              "price": 190
-            },
-            {
-              "nameEn": "Garden room",
-              "nameDe": "Gartenzimmer",
-              "size": 30,
-              "guests": 2,
-              "price": 240
-            },
-            {
-              "nameEn": "Bath suite",
-              "nameDe": "Badesuite",
-              "size": 46,
-              "guests": 4,
-              "price": 395
-            }
-          ]
+        "translate": {
+          "iv": false
         }
       },
       "id": "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c",
@@ -160,6 +126,11 @@
         "place": {
           "en": "Valle de Guadalupe, Mexico",
           "de": "Valle de Guadalupe, Mexiko"
+        },
+        "destination": {
+          "iv": [
+            "96f68e3a-ad6e-46c0-85d1-52961e5f98b4"
+          ]
         },
         "summary": {
           "en": "Twelve timber cabins on a hillside, facing a valley that turns gold at six.",
@@ -186,36 +157,14 @@
         },
         "amenities": {
           "iv": [
-            "breakfast",
-            "dogs",
-            "parking",
-            "restaurant"
+            "5f339025-682a-46b6-83a0-4944ed6cb003",
+            "c7d8b391-8267-479c-87d6-356c77839ce4",
+            "0798c651-3233-4ff3-8566-b72bd816797c",
+            "7bce23b3-b979-40b4-8011-2ae99e62cce5"
           ]
         },
-        "rooms": {
-          "iv": [
-            {
-              "nameEn": "Hillside cabin",
-              "nameDe": "Hütte am Hang",
-              "size": 28,
-              "guests": 2,
-              "price": 210
-            },
-            {
-              "nameEn": "Corner cabin",
-              "nameDe": "Eckhütte",
-              "size": 34,
-              "guests": 3,
-              "price": 265
-            },
-            {
-              "nameEn": "Family cabin",
-              "nameDe": "Familienhütte",
-              "size": 52,
-              "guests": 5,
-              "price": 380
-            }
-          ]
+        "translate": {
+          "iv": false
         }
       },
       "id": "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",

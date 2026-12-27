@@ -114,6 +114,23 @@
         "source": "Unsplash"
       },
       "isProtected": false
+    },
+    {
+      "id": "ea1365e7-a63a-40cd-8d33-bb9dd2fa39ba",
+      "mimeType": "image/svg+xml",
+      "fileName": "logo.svg",
+      "fileHash": "83xLsOZcSX2y7MCgFbyPsd7GAOrtZpu5L5ZDcHoLqAw=",
+      "folderPath": "",
+      "slug": "logo.svg",
+      "tags": [
+        "type/svg",
+        "image"
+      ],
+      "metadata": {
+        "alt": "Logo of Quiet Hours",
+        "author": "Squidex"
+      },
+      "isProtected": false
     }
   ]
 }

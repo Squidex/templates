@@ -5,7 +5,7 @@
     "noFieldRecreation": false,
     "properties": {
       "label": "Booking requests",
-      "hints": "Created by the form on the website. Requests are drafts until somebody publishes them.",
+      "hints": "Created by the form on the website. Change the status to answer a request.",
       "validateOnPublish": false
     },
     "scripts": {},
@@ -92,6 +92,30 @@
         }
       },
       {
+        "name": "room",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": true,
+          "mustBePublished": false,
+          "editor": "Dropdown",
+          "schemaIds": [
+            "rooms"
+          ],
+          "label": "Room",
+          "maxItems": 1,
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
         "name": "arrival",
         "isHidden": false,
         "isLocked": false,
@@ -133,8 +157,8 @@
         "partitioning": "invariant",
         "properties": {
           "fieldType": "Number",
-          "maxValue": 8.0,
-          "minValue": 1.0,
+          "maxValue": 8,
+          "minValue": 1,
           "isUnique": false,
           "inlineEditable": false,
           "editor": "Input",
@@ -162,6 +186,33 @@
           "contentType": "Unspecified",
           "editor": "TextArea",
           "label": "Message",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "language",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Dropdown",
+          "label": "Language",
+          "allowedValues": [
+            "en",
+            "de"
+          ],
+          "hints": "The language of the answer.",
           "isRequired": false,
           "isRequiredOnPublish": false,
           "isHalfWidth": false,

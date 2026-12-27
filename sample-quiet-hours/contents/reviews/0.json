@@ -1,0 +1,131 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Ines"
+        },
+        "hotel": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        },
+        "rating": {
+          "iv": 5
+        },
+        "text": {
+          "iv": "I swam at six in the morning and did not say a word until breakfast. Perfect."
+        }
+      },
+      "id": "66e4c5b7-4989-4b6d-85b2-1e5140b96b2f",
+      "status": "Published"
+    },
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Paul"
+        },
+        "hotel": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        },
+        "rating": {
+          "iv": 4
+        },
+        "text": {
+          "iv": "Very quiet, very good food. The sauna could open a little earlier."
+        }
+      },
+      "id": "31a5288d-8be5-4005-8f8d-5709a822c7d0",
+      "status": "Published"
+    },
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Amira"
+        },
+        "hotel": {
+          "iv": [
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        },
+        "rating": {
+          "iv": 4
+        },
+        "text": {
+          "iv": "I finished half of my book in the lounge. The coffee really keeps coming."
+        }
+      },
+      "id": "549f71a5-4ff0-407d-8354-3dc815b91617",
+      "status": "Published"
+    },
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Jonas"
+        },
+        "hotel": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        },
+        "rating": {
+          "iv": 5
+        },
+        "text": {
+          "iv": "We lit the stove, watched the valley and forgot to charge our phones."
+        }
+      },
+      "id": "36d4fbd5-231c-4f9f-84de-7c7a1a3acf72",
+      "status": "Published"
+    },
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Lena"
+        },
+        "hotel": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        },
+        "rating": {
+          "iv": 5
+        },
+        "text": {
+          "iv": "The basket at the door in the morning is the best breakfast I had in years."
+        }
+      },
+      "id": "e0dc6038-89c4-47b2-8f4f-32d5a8f0785e",
+      "status": "Published"
+    },
+    {
+      "schema": "reviews",
+      "data": {
+        "name": {
+          "iv": "Theo"
+        },
+        "hotel": {
+          "iv": [
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        },
+        "rating": {
+          "iv": 2
+        },
+        "text": {
+          "iv": "My train was late and I arrived at midnight. Somebody should have told me about the code for the door."
+        }
+      },
+      "id": "7a941400-ddfd-408e-858a-cc23a08cc6c1",
+      "status": "Draft"
+    }
+  ]
+}

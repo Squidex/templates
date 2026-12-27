@@ -1,0 +1,93 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "offers",
+      "data": {
+        "title": {
+          "en": "Midweek quiet",
+          "de": "Ruhe unter der Woche"
+        },
+        "text": {
+          "en": "Stay from Sunday to Thursday, when the houses are at their quietest.",
+          "de": "Übernachte von Sonntag bis Donnerstag, wenn es in den Häusern am ruhigsten ist."
+        },
+        "discount": {
+          "iv": 15
+        },
+        "validFrom": {
+          "iv": "2026-01-01T00:00:00Z"
+        },
+        "validTo": {
+          "iv": null
+        },
+        "hotels": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c",
+            "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+          ]
+        }
+      },
+      "id": "1985273b-d17f-4842-8105-6638e199dbe9",
+      "status": "Published"
+    },
+    {
+      "schema": "offers",
+      "data": {
+        "title": {
+          "en": "Seven nights",
+          "de": "Sieben Nächte"
+        },
+        "text": {
+          "en": "It takes three days to arrive. Stay a week and have four left.",
+          "de": "Das Ankommen dauert drei Tage. Bleib eine Woche, dann hast du noch vier."
+        },
+        "discount": {
+          "iv": 20
+        },
+        "validFrom": {
+          "iv": "2026-01-01T00:00:00Z"
+        },
+        "validTo": {
+          "iv": "2035-12-31T00:00:00Z"
+        },
+        "hotels": {
+          "iv": [
+            "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+          ]
+        }
+      },
+      "id": "ae7fa1e6-d0b9-4ef8-8a60-08582d26ed48",
+      "status": "Published"
+    },
+    {
+      "schema": "offers",
+      "data": {
+        "title": {
+          "en": "First snow",
+          "de": "Erster Schnee"
+        },
+        "text": {
+          "en": "This offer has ended, so the website does not show it.",
+          "de": "Dieses Angebot ist abgelaufen, deshalb zeigt es die Website nicht."
+        },
+        "discount": {
+          "iv": 25
+        },
+        "validFrom": {
+          "iv": "2025-11-01T00:00:00Z"
+        },
+        "validTo": {
+          "iv": "2026-01-31T00:00:00Z"
+        },
+        "hotels": {
+          "iv": [
+            "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+          ]
+        }
+      },
+      "id": "e3f650b2-2c90-43b5-85e0-9b08b09c5f77",
+      "status": "Published"
+    }
+  ]
+}

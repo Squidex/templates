@@ -7,7 +7,10 @@
       "label": "Journal",
       "validateOnPublish": false
     },
-    "scripts": {},
+    "scripts": {
+      "create": "// Translates empty German texts when the editor turns on \"Translate to German\".\nvar data = ctx.data;\n\nif (data.translate && data.translate.iv) {\n    // The first task ends when all translations have been started.\n    var pending = 1;\n\n    var finish = function () {\n        pending--;\n\n        if (pending === 0) {\n            replace();\n        }\n    };\n\n    var translateText = function (source, save) {\n        pending++;\n\n        translate(source, 'de', function (text) {\n            // The text is empty if there is no translation service.\n            if (text) {\n                save(text);\n            }\n\n            finish();\n        }, 'en');\n    };\n\n    data.translate.iv = false;\n\n    ['title', 'summary'].forEach(function (name) {\n        var field = data[name];\n\n        if (field && field.en && !field.de) {\n            translateText(field.en, function (text) { field.de = text; });\n        }\n    });\n\n    var body = data.body;\n\n    if (body && body.en && body.en.length > 0 && !(body.de && body.de.length > 0)) {\n        // Images and hotels are the same in both languages.\n        var translated = JSON.parse(JSON.stringify(body.en));\n\n        translated.forEach(function (section) {\n            ['title', 'text', 'caption'].forEach(function (name) {\n                if (section[name]) {\n                    translateText(section[name], function (text) {\n                        section[name] = text;\n                        body.de = translated;\n                    });\n                }\n            });\n        });\n    }\n\n    finish();\n}",
+      "update": "// Translates empty German texts when the editor turns on \"Translate to German\".\nvar data = ctx.data;\n\nif (data.translate && data.translate.iv) {\n    // The first task ends when all translations have been started.\n    var pending = 1;\n\n    var finish = function () {\n        pending--;\n\n        if (pending === 0) {\n            replace();\n        }\n    };\n\n    var translateText = function (source, save) {\n        pending++;\n\n        translate(source, 'de', function (text) {\n            // The text is empty if there is no translation service.\n            if (text) {\n                save(text);\n            }\n\n            finish();\n        }, 'en');\n    };\n\n    data.translate.iv = false;\n\n    ['title', 'summary'].forEach(function (name) {\n        var field = data[name];\n\n        if (field && field.en && !field.de) {\n            translateText(field.en, function (text) { field.de = text; });\n        }\n    });\n\n    var body = data.body;\n\n    if (body && body.en && body.en.length > 0 && !(body.de && body.de.length > 0)) {\n        // Images and hotels are the same in both languages.\n        var translated = JSON.parse(JSON.stringify(body.en));\n\n        translated.forEach(function (section) {\n            ['title', 'text', 'caption'].forEach(function (name) {\n                if (section[name]) {\n                    translateText(section[name], function (text) {\n                        section[name] = text;\n                        body.de = translated;\n                    });\n                }\n            });\n        });\n    }\n\n    finish();\n}"
+    },
     "fieldsInReferences": [
       "data.title"
     ],
@@ -140,6 +143,30 @@
         }
       },
       {
+        "name": "destination",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": true,
+          "mustBePublished": false,
+          "editor": "Dropdown",
+          "schemaIds": [
+            "destinations"
+          ],
+          "label": "Destination",
+          "maxItems": 1,
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
         "name": "author",
         "isHidden": false,
         "isLocked": false,
@@ -197,6 +224,25 @@
             "photo-notes"
           ],
           "label": "Body",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "translate",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Boolean",
+          "inlineEditable": false,
+          "editor": "Toggle",
+          "label": "Translate to German",
+          "hints": "Fills the empty German texts when you save. Check them before you publish. Requires a translation service in Squidex.",
           "isRequired": false,
           "isRequiredOnPublish": false,
           "isHalfWidth": false,

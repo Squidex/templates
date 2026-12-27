@@ -132,6 +132,14 @@
               "schemaName": "text"
             }
           ]
+        },
+        "destination": {
+          "iv": [
+            "483fb113-71c1-4302-883b-3145a0abc60a"
+          ]
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "5d96d11d-8f07-40c2-a570-44ba4327ec0a",
@@ -224,6 +232,14 @@
               "schemaName": "hotel-list"
             }
           ]
+        },
+        "destination": {
+          "iv": [
+            "ef43af0f-d5e7-4f0a-8f5d-a9b090eae0a5"
+          ]
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "357faee4-f71b-41e4-b012-93a1f651adaa",
@@ -274,6 +290,14 @@
               "schemaName": "text"
             }
           ]
+        },
+        "destination": {
+          "iv": [
+            "30862403-e1eb-4089-8d16-438e77eed37a"
+          ]
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "cb9afa02-f1bc-4418-a537-bd39bae1e64e",
@@ -340,6 +364,14 @@
               "schemaName": "hotel-list"
             }
           ]
+        },
+        "destination": {
+          "iv": [
+            "ef43af0f-d5e7-4f0a-8f5d-a9b090eae0a5"
+          ]
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "50f2ab13-63aa-44a9-8a5f-0275a225ecf3",
@@ -418,6 +450,14 @@
               "schemaName": "hotel-list"
             }
           ]
+        },
+        "destination": {
+          "iv": [
+            "96f68e3a-ad6e-46c0-85d1-52961e5f98b4"
+          ]
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "68ce628a-cc8d-4069-ae83-e5822536a50f",
@@ -488,6 +528,12 @@
               "schemaName": "hotel-list"
             }
           ]
+        },
+        "destination": {
+          "iv": []
+        },
+        "translate": {
+          "iv": false
         }
       },
       "id": "d85ef78a-c35a-4dcb-a107-d95f945c82e7",

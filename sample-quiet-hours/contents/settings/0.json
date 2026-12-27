@@ -1,0 +1,45 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "schema": "settings",
+      "data": {
+        "name": {
+          "iv": "Quiet Hours"
+        },
+        "logo": {
+          "iv": [
+            "ea1365e7-a63a-40cd-8d33-bb9dd2fa39ba"
+          ]
+        },
+        "footer": {
+          "en": "A sample website. The hotels are fictional.",
+          "de": "Eine Beispiel-Website. Die Hotels sind erfunden."
+        },
+        "email": {
+          "iv": "hello@example.com"
+        },
+        "phone": {
+          "iv": "+43 5574 000000"
+        },
+        "address": {
+          "iv": "Seestraße 1\n6900 Bregenz\nAustria"
+        },
+        "links": {
+          "iv": [
+            {
+              "label": "Instagram",
+              "url": "https://www.instagram.com"
+            },
+            {
+              "label": "YouTube",
+              "url": "https://www.youtube.com"
+            }
+          ]
+        }
+      },
+      "id": "65a17b3e-863e-4606-8161-f4a3d7ade80b",
+      "status": "Published"
+    }
+  ]
+}

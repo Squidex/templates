@@ -1,0 +1,43 @@
+{
+  "$schema": "./../__json/workflow.json",
+  "name": "Booking requests",
+  "steps": {
+    "New": {
+      "transitions": {
+        "Confirmed": {},
+        "Declined": {}
+      },
+      "color": "#4b8ec2",
+      "validate": false,
+      "noUpdate": false
+    },
+    "Confirmed": {
+      "transitions": {
+        "Declined": {}
+      },
+      "color": "#4bb958",
+      "validate": true,
+      "noUpdate": true
+    },
+    "Declined": {
+      "transitions": {
+        "New": {}
+      },
+      "color": "#c0392b",
+      "validate": false,
+      "noUpdate": true
+    },
+    "Published": {
+      "transitions": {
+        "New": {}
+      },
+      "color": "#8091a5",
+      "validate": false,
+      "noUpdate": true
+    }
+  },
+  "schemaIds": [
+    "booking-requests"
+  ],
+  "initial": "New"
+}

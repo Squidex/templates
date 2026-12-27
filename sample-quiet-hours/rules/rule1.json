@@ -1,0 +1,32 @@
+{
+  "$schema": "./../__json/rule.json",
+  "isEnabled": false,
+  "name": "Answer booking request",
+  "trigger": {
+    "triggerType": "ContentChanged",
+    "schemas": [
+      {
+        "schemaId": "booking-requests",
+        "condition": "event.type == 'StatusChanged' && (event.status == 'Confirmed' || event.status == 'Declined')"
+      }
+    ],
+    "handleAll": false
+  },
+  "flow": {
+    "initialStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e02",
+    "steps": {
+      "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e02": {
+        "step": {
+          "stepType": "Email",
+          "serverHost": "smtp.example.com",
+          "serverPort": 587,
+          "messageFrom": "hello@example.com",
+          "messageTo": "Liquid({{ event.data.email.iv }})",
+          "messageSubject": "Liquid({% capture status %}{{ event.status }}{% endcapture %}{% if event.data.language.iv == 'de' %}{% if status == 'Confirmed' %}Dein Aufenthalt ist bestätigt{% else %}Deine Anfrage{% endif %}{% else %}{% if status == 'Confirmed' %}Your stay is confirmed{% else %}Your request{% endif %}{% endif %})",
+          "messageBody": "Liquid({% capture status %}{{ event.status }}{% endcapture %}{% reference 'hotel', event.data.hotel.iv[0] %}{% if event.data.language.iv == 'de' %}<p>Hallo {{ event.data.name.iv | escape_once }},</p><p>{% if status == 'Confirmed' %}wir freuen uns auf dich im {{ hotel.data.name.iv | escape_once }}, vom {{ event.data.arrival.iv | date: '%d.%m.%Y' }} bis zum {{ event.data.departure.iv | date: '%d.%m.%Y' }}.{% else %}leider ist im {{ hotel.data.name.iv | escape_once }} an diesen Tagen kein Zimmer frei.{% endif %}</p>{% else %}<p>Hello {{ event.data.name.iv | escape_once }},</p><p>{% if status == 'Confirmed' %}we look forward to seeing you at {{ hotel.data.name.iv | escape_once }}, from {{ event.data.arrival.iv | date: '%Y-%m-%d' }} to {{ event.data.departure.iv | date: '%Y-%m-%d' }}.{% else %}unfortunately {{ hotel.data.name.iv | escape_once }} has no free room on these days.{% endif %}</p>{% endif %})"
+        },
+        "ignoreError": false
+      }
+    }
+  }
+}

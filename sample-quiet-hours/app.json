@@ -26,21 +26,44 @@
   "roles": {
     "Browser": {
       "permissions": [
+        "contents.amenities.read",
         "contents.authors.read",
+        "contents.destinations.read",
         "contents.hotels.read",
+        "contents.offers.read",
         "contents.pages.read",
         "contents.posts.read",
-        "contents.booking-requests.create"
+        "contents.reviews.read",
+        "contents.rooms.read",
+        "contents.settings.read",
+        "contents.booking-requests.create",
+        "contents.reviews.create"
+      ],
+      "properties": {}
+    },
+    "Reception": {
+      "permissions": [
+        "contents.booking-requests",
+        "contents.hotels.read",
+        "contents.reviews",
+        "contents.rooms.read"
       ],
       "properties": {}
     },
     "Website": {
       "permissions": [
+        "contents.amenities.read",
         "contents.authors.read",
+        "contents.destinations.read",
         "contents.hotels.read",
+        "contents.offers.read",
         "contents.pages.read",
         "contents.posts.read",
-        "contents.booking-requests.create"
+        "contents.reviews.read",
+        "contents.rooms.read",
+        "contents.settings.read",
+        "contents.booking-requests.create",
+        "contents.reviews.create"
       ],
       "properties": {}
     }

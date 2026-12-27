@@ -5,9 +5,13 @@
     "noFieldRecreation": false,
     "properties": {
       "label": "Hotels",
-      "validateOnPublish": false
+      "validateOnPublish": false,
+      "contentSidebarUrl": "http://localhost:3000/editor/hotel-dashboard.html"
     },
-    "scripts": {},
+    "scripts": {
+      "create": "// Translates empty German texts when the editor turns on \"Translate to German\".\nvar data = ctx.data;\n\nif (data.translate && data.translate.iv) {\n    // The first task ends when all translations have been started.\n    var pending = 1;\n\n    var finish = function () {\n        pending--;\n\n        if (pending === 0) {\n            replace();\n        }\n    };\n\n    var translateText = function (source, save) {\n        pending++;\n\n        translate(source, 'de', function (text) {\n            // The text is empty if there is no translation service.\n            if (text) {\n                save(text);\n            }\n\n            finish();\n        }, 'en');\n    };\n\n    data.translate.iv = false;\n\n    ['place', 'summary', 'description'].forEach(function (name) {\n        var field = data[name];\n\n        if (field && field.en && !field.de) {\n            translateText(field.en, function (text) { field.de = text; });\n        }\n    });\n\n    finish();\n}",
+      "update": "// Translates empty German texts when the editor turns on \"Translate to German\".\nvar data = ctx.data;\n\nif (data.translate && data.translate.iv) {\n    // The first task ends when all translations have been started.\n    var pending = 1;\n\n    var finish = function () {\n        pending--;\n\n        if (pending === 0) {\n            replace();\n        }\n    };\n\n    var translateText = function (source, save) {\n        pending++;\n\n        translate(source, 'de', function (text) {\n            // The text is empty if there is no translation service.\n            if (text) {\n                save(text);\n            }\n\n            finish();\n        }, 'en');\n    };\n\n    data.translate.iv = false;\n\n    ['place', 'summary', 'description'].forEach(function (name) {\n        var field = data[name];\n\n        if (field && field.en && !field.de) {\n            translateText(field.en, function (text) { field.de = text; });\n        }\n    });\n\n    finish();\n}"
+    },
     "fieldsInReferences": [
       "data.name"
     ],
@@ -82,6 +86,30 @@
           "label": "Place",
           "hints": "City or region and country.",
           "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "destination",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": true,
+          "mustBePublished": false,
+          "editor": "Dropdown",
+          "schemaIds": [
+            "destinations"
+          ],
+          "label": "Destination",
+          "maxItems": 1,
+          "isRequired": false,
           "isRequiredOnPublish": false,
           "isHalfWidth": false,
           "isCreateOnly": false,
@@ -182,7 +210,7 @@
         "partitioning": "invariant",
         "properties": {
           "fieldType": "Number",
-          "minValue": 0.0,
+          "minValue": 0,
           "isUnique": false,
           "inlineEditable": false,
           "editor": "Input",
@@ -202,17 +230,14 @@
         "isDisabled": false,
         "partitioning": "invariant",
         "properties": {
-          "fieldType": "Tags",
-          "allowedValues": [
-            "breakfast",
-            "dogs",
-            "parking",
-            "pool",
-            "restaurant",
-            "sauna"
-          ],
-          "createEnum": false,
+          "fieldType": "References",
+          "allowDuplicates": false,
+          "resolveReference": false,
+          "mustBePublished": false,
           "editor": "Checkboxes",
+          "schemaIds": [
+            "amenities"
+          ],
           "label": "Amenities",
           "isRequired": false,
           "isRequiredOnPublish": false,
@@ -222,121 +247,23 @@
         }
       },
       {
-        "name": "rooms",
+        "name": "translate",
         "isHidden": false,
         "isLocked": false,
         "isDisabled": false,
         "partitioning": "invariant",
         "properties": {
-          "fieldType": "Array",
-          "calculatedDefaultValue": "EmptyArray",
-          "label": "Rooms",
+          "fieldType": "Boolean",
+          "inlineEditable": false,
+          "editor": "Toggle",
+          "label": "Translate to German",
+          "hints": "Fills the empty German texts when you save. Check them before you publish. Requires a translation service in Squidex.",
           "isRequired": false,
           "isRequiredOnPublish": false,
           "isHalfWidth": false,
           "isCreateOnly": false,
           "searchMode": "Default"
-        },
-        "nested": [
-          {
-            "name": "nameEn",
-            "isHidden": false,
-            "isLocked": false,
-            "isDisabled": false,
-            "properties": {
-              "fieldType": "String",
-              "isUnique": false,
-              "isEmbeddable": false,
-              "inlineEditable": false,
-              "createEnum": false,
-              "contentType": "Unspecified",
-              "editor": "Input",
-              "label": "Name (English)",
-              "isRequired": true,
-              "isRequiredOnPublish": false,
-              "isHalfWidth": false,
-              "isCreateOnly": false,
-              "searchMode": "Default"
-            }
-          },
-          {
-            "name": "nameDe",
-            "isHidden": false,
-            "isLocked": false,
-            "isDisabled": false,
-            "properties": {
-              "fieldType": "String",
-              "isUnique": false,
-              "isEmbeddable": false,
-              "inlineEditable": false,
-              "createEnum": false,
-              "contentType": "Unspecified",
-              "editor": "Input",
-              "label": "Name (German)",
-              "isRequired": false,
-              "isRequiredOnPublish": false,
-              "isHalfWidth": false,
-              "isCreateOnly": false,
-              "searchMode": "Default"
-            }
-          },
-          {
-            "name": "size",
-            "isHidden": false,
-            "isLocked": false,
-            "isDisabled": false,
-            "properties": {
-              "fieldType": "Number",
-              "isUnique": false,
-              "inlineEditable": false,
-              "editor": "Input",
-              "label": "Size in m²",
-              "isRequired": false,
-              "isRequiredOnPublish": false,
-              "isHalfWidth": false,
-              "isCreateOnly": false,
-              "searchMode": "Default"
-            }
-          },
-          {
-            "name": "guests",
-            "isHidden": false,
-            "isLocked": false,
-            "isDisabled": false,
-            "properties": {
-              "fieldType": "Number",
-              "minValue": 1.0,
-              "isUnique": false,
-              "inlineEditable": false,
-              "editor": "Input",
-              "label": "Guests",
-              "isRequired": true,
-              "isRequiredOnPublish": false,
-              "isHalfWidth": false,
-              "isCreateOnly": false,
-              "searchMode": "Default"
-            }
-          },
-          {
-            "name": "price",
-            "isHidden": false,
-            "isLocked": false,
-            "isDisabled": false,
-            "properties": {
-              "fieldType": "Number",
-              "minValue": 0.0,
-              "isUnique": false,
-              "inlineEditable": false,
-              "editor": "Input",
-              "label": "Price per night in EUR",
-              "isRequired": true,
-              "isRequiredOnPublish": false,
-              "isHalfWidth": false,
-              "isCreateOnly": false,
-              "searchMode": "Default"
-            }
-          }
-        ]
+        }
       }
     ],
     "previewUrls": {

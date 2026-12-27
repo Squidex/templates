@@ -111,6 +111,11 @@
               "schemaName": "hotel-list"
             },
             {
+              "schemaId": "offer-list",
+              "title": "Offers",
+              "schemaName": "offer-list"
+            },
+            {
               "schemaId": "quote",
               "text": "I came for two nights and read three books.",
               "source": "Guest at Terrace House",
@@ -144,6 +149,11 @@
                 "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
               ],
               "schemaName": "hotel-list"
+            },
+            {
+              "schemaId": "offer-list",
+              "title": "Angebote",
+              "schemaName": "offer-list"
             },
             {
               "schemaId": "quote",
