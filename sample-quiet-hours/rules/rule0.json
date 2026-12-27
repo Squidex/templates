@@ -4,21 +4,8 @@
   "name": "Update website",
   "trigger": {
     "triggerType": "ContentChanged",
-    "schemas": [
-      {
-        "schemaId": "authors"
-      },
-      {
-        "schemaId": "hotels"
-      },
-      {
-        "schemaId": "pages"
-      },
-      {
-        "schemaId": "posts"
-      }
-    ],
-    "handleAll": false
+    "schemas": [],
+    "handleAll": true
   },
   "flow": {
     "initialStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e01",
