@@ -1,0 +1,169 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "pages",
+      "data": {
+        "title": {
+          "en": "About us",
+          "de": "Über uns"
+        },
+        "slug": {
+          "iv": "about"
+        },
+        "showInMenu": {
+          "iv": true
+        },
+        "description": {
+          "en": "Who runs Quiet Hours.",
+          "de": "Wer hinter Quiet Hours steht."
+        },
+        "sections": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>Quiet Hours is run by six people who used to work in much louder hotels. We look for buildings that are already calm and try not to spoil them.</p><p>Every house has its own kitchen, its own manager and its own habits. What they share is a rule: if something hums, blinks or beeps, it has to go.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "Lounge, hall and terrace",
+              "images": [
+                "f932512c-d747-4264-9af9-df5fc0c2acd0",
+                "6062309e-9b5d-48a3-96c1-475ec8cd403c",
+                "357ab688-7317-4f45-8158-4615a269aa2f"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "quote",
+              "text": "A good hotel is one you cannot hear.",
+              "source": "Mara Lindqvist",
+              "schemaName": "quote"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Hinter Quiet Hours stehen sechs Leute, die früher in viel lauteren Hotels gearbeitet haben. Wir suchen Häuser, die schon ruhig sind, und versuchen, sie nicht zu verderben.</p><p>Jedes Haus hat eine eigene Küche, eine eigene Leitung und eigene Gewohnheiten. Gemeinsam ist ihnen eine Regel: Was brummt, blinkt oder piept, muss raus.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "Lounge, Halle und Terrasse",
+              "images": [
+                "f932512c-d747-4264-9af9-df5fc0c2acd0",
+                "6062309e-9b5d-48a3-96c1-475ec8cd403c",
+                "357ab688-7317-4f45-8158-4615a269aa2f"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "quote",
+              "text": "Ein gutes Hotel hört man nicht.",
+              "source": "Mara Lindqvist",
+              "schemaName": "quote"
+            }
+          ]
+        }
+      },
+      "id": "8c7d24f5-6ba9-45c5-932f-6fd9b7c6ded8",
+      "status": "Published"
+    },
+    {
+      "schema": "pages",
+      "data": {
+        "title": {
+          "en": "Small hotels for people who like it quiet",
+          "de": "Kleine Hotels für alle, die es ruhig mögen"
+        },
+        "slug": {
+          "iv": "home"
+        },
+        "showInMenu": {
+          "iv": false
+        },
+        "description": {
+          "en": "Three small hotels in Mexico, England and Austria, and a journal about staying in them.",
+          "de": "Drei kleine Hotels in Mexiko, England und Österreich und ein Journal über das Leben darin."
+        },
+        "sections": {
+          "en": [
+            {
+              "schemaId": "hero",
+              "title": "Small hotels for people who like it quiet",
+              "text": "Three houses, fifty-four rooms, no televisions.",
+              "image": [
+                "357ab688-7317-4f45-8158-4615a269aa2f"
+              ],
+              "linkText": "See the hotels",
+              "linkUrl": "/hotels",
+              "schemaName": "hero"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Three houses",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            },
+            {
+              "schemaId": "quote",
+              "text": "I came for two nights and read three books.",
+              "source": "Guest at Terrace House",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "latest-posts",
+              "title": "From the journal",
+              "count": 3,
+              "schemaName": "latest-posts"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "hero",
+              "title": "Kleine Hotels für alle, die es ruhig mögen",
+              "text": "Drei Häuser, vierundfünfzig Zimmer, keine Fernseher.",
+              "image": [
+                "357ab688-7317-4f45-8158-4615a269aa2f"
+              ],
+              "linkText": "Zu den Hotels",
+              "linkUrl": "/hotels",
+              "schemaName": "hero"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Drei Häuser",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            },
+            {
+              "schemaId": "quote",
+              "text": "Ich kam für zwei Nächte und habe drei Bücher gelesen.",
+              "source": "Gast im Terrace House",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "latest-posts",
+              "title": "Aus dem Journal",
+              "count": 3,
+              "schemaName": "latest-posts"
+            }
+          ]
+        }
+      },
+      "id": "bffcef87-be17-4634-ac66-32c2b82c1f85",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "hours3",
+  "sourceUrl": "http://localhost:5000/"
+}

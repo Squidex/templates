@@ -1,0 +1,110 @@
+# Quiet Hours: Hotel Website with Journal
+
+A complete website for a small, fictional hotel group with a journal, in English and German.
+
+Source code for this sample is available under:
+
+* [Next.js](https://github.com/Squidex/squidex-samples/tree/master/starters/quiet-hours/nextjs)
+* [Specification to build it with another framework](https://github.com/Squidex/squidex-samples/tree/master/starters/quiet-hours)
+
+It contains
+
+* Hotels with photos, rooms, amenities, prices and locations.
+* A journal with authors, categories and posts that consist of sections.
+* Pages that editors build from sections: hero, text, quote, gallery, hotels and latest posts.
+* Booking requests that are created by the form on the website.
+* A client `website` with a role that can read the content and create booking requests, but not read them.
+
+Usage
+
+```
+// Add a config to your app.
+sq config add <APP> <CLIENT_ID> <CLIENT_SECRET>
+
+// Switch to your app.
+sq config use <APP>
+
+// Import this folder
+sq sync in https://github.com/Squidex/templates.git/?folder=sample-quiet-hours
+```
+
+The preview buttons open `http://localhost:3000`. Change the preview URLs of the schemas `hotels`, `pages` and `posts` when you publish the website.
+
+## Photos
+
+The photos are from [Unsplash](https://unsplash.com): Boxed Water Is Better (room), Clifford (london), Li Yang (pool), Manuel Moreno (valley), Road Trip with Raj (hall) and Toa Heftiba (lounge).
+
+## App
+
+### Clients
+
+2 client(s).
+
+| Name    | Label   | Role    |
+| ------- | ------- | ------- |
+| default | default | Owner   |
+| website | Website | Website |
+
+### Roles
+
+1 role(s).
+
+| Name    | Permissions |
+| ------- | ----------- |
+| Website | 5           |
+
+### Languages
+
+2 language(s).
+
+| Code | Master |
+| ---- | ------ |
+| de   | n      |
+| en   | y      |
+
+## AssetFolders
+
+0 asset folder(s).
+
+## Assets
+
+6 asset(s).
+
+## Contents
+
+13 content(s).
+
+| Schema  | Counts |
+| ------- | ------ |
+| authors | 2      |
+| hotels  | 3      |
+| pages   | 2      |
+| posts   | 6      |
+
+## Rules
+
+0 rule(s).
+
+## Schemas
+
+11 schema(s).
+
+| Schema           | Type      | Fields |
+| ---------------- | --------- | ------ |
+| authors          | Default   | 2      |
+| booking-requests | Default   | 7      |
+| gallery          | Component | 2      |
+| hero             | Component | 5      |
+| hotel-list       | Component | 2      |
+| hotels           | Default   | 10     |
+| latest-posts     | Component | 2      |
+| pages            | Default   | 5      |
+| posts            | Default   | 8      |
+| quote            | Component | 2      |
+| text             | Component | 1      |
+
+## Workflows
+
+0 workflow(s).
+
+Logo: [Logo](../_images/add-template.svg)

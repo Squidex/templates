@@ -1,0 +1,46 @@
+{
+  "$schema": "./__json/app.json",
+  "clients": {
+    "default": {
+      "role": "Owner",
+      "name": "default",
+      "allowAnonymous": false,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    },
+    "website": {
+      "role": "Website",
+      "name": "Website",
+      "allowAnonymous": false,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    }
+  },
+  "roles": {
+    "Website": {
+      "permissions": [
+        "contents.authors.read",
+        "contents.hotels.read",
+        "contents.pages.read",
+        "contents.posts.read",
+        "contents.booking-requests.create"
+      ],
+      "properties": {}
+    }
+  },
+  "languages": {
+    "en": {
+      "isMaster": true,
+      "isOptional": false,
+      "fallback": []
+    },
+    "de": {
+      "isMaster": false,
+      "isOptional": true,
+      "fallback": [
+        "en"
+      ]
+    }
+  },
+  "contributors": {}
+}

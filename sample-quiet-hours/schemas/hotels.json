@@ -1,0 +1,352 @@
+{
+  "$schema": "./../__json/schema.json",
+  "schema": {
+    "noFieldDeletion": false,
+    "noFieldRecreation": false,
+    "properties": {
+      "label": "Hotels",
+      "validateOnPublish": false
+    },
+    "scripts": {},
+    "fieldsInReferences": [
+      "data.name"
+    ],
+    "fieldsInLists": [
+      "data.name",
+      "data.place",
+      "data.priceFrom",
+      "status"
+    ],
+    "fields": [
+      {
+        "name": "name",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Input",
+          "label": "Name",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "slug",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "String",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only.",
+          "isUnique": true,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Slug",
+          "label": "Slug",
+          "hints": "Part of the address. The same for all languages.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "place",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "Input",
+          "label": "Place",
+          "hints": "City or region and country.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "summary",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "maxLength": 200,
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "TextArea",
+          "label": "Summary",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "description",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "language",
+        "properties": {
+          "fieldType": "String",
+          "isUnique": false,
+          "isEmbeddable": false,
+          "inlineEditable": false,
+          "createEnum": false,
+          "contentType": "Unspecified",
+          "editor": "RichText",
+          "label": "Description",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "photos",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Assets",
+          "previewMode": "ImageAndFileName",
+          "minItems": 1,
+          "expectedType": "Image",
+          "resolveFirst": true,
+          "mustBeImage": true,
+          "resolveImage": true,
+          "allowDuplicates": false,
+          "label": "Photos",
+          "hints": "The first photo is the cover.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "location",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Geolocation",
+          "editor": "Map",
+          "label": "Location",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "priceFrom",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Number",
+          "minValue": 0.0,
+          "isUnique": false,
+          "inlineEditable": false,
+          "editor": "Input",
+          "label": "Price from",
+          "hints": "Lowest price per night in EUR.",
+          "isRequired": true,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "amenities",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Tags",
+          "allowedValues": [
+            "breakfast",
+            "dogs",
+            "parking",
+            "pool",
+            "restaurant",
+            "sauna"
+          ],
+          "createEnum": false,
+          "editor": "Checkboxes",
+          "label": "Amenities",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        }
+      },
+      {
+        "name": "rooms",
+        "isHidden": false,
+        "isLocked": false,
+        "isDisabled": false,
+        "partitioning": "invariant",
+        "properties": {
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray",
+          "label": "Rooms",
+          "isRequired": false,
+          "isRequiredOnPublish": false,
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
+        },
+        "nested": [
+          {
+            "name": "nameEn",
+            "isHidden": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "properties": {
+              "fieldType": "String",
+              "isUnique": false,
+              "isEmbeddable": false,
+              "inlineEditable": false,
+              "createEnum": false,
+              "contentType": "Unspecified",
+              "editor": "Input",
+              "label": "Name (English)",
+              "isRequired": true,
+              "isRequiredOnPublish": false,
+              "isHalfWidth": false,
+              "isCreateOnly": false,
+              "searchMode": "Default"
+            }
+          },
+          {
+            "name": "nameDe",
+            "isHidden": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "properties": {
+              "fieldType": "String",
+              "isUnique": false,
+              "isEmbeddable": false,
+              "inlineEditable": false,
+              "createEnum": false,
+              "contentType": "Unspecified",
+              "editor": "Input",
+              "label": "Name (German)",
+              "isRequired": false,
+              "isRequiredOnPublish": false,
+              "isHalfWidth": false,
+              "isCreateOnly": false,
+              "searchMode": "Default"
+            }
+          },
+          {
+            "name": "size",
+            "isHidden": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "properties": {
+              "fieldType": "Number",
+              "isUnique": false,
+              "inlineEditable": false,
+              "editor": "Input",
+              "label": "Size in m²",
+              "isRequired": false,
+              "isRequiredOnPublish": false,
+              "isHalfWidth": false,
+              "isCreateOnly": false,
+              "searchMode": "Default"
+            }
+          },
+          {
+            "name": "guests",
+            "isHidden": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "properties": {
+              "fieldType": "Number",
+              "minValue": 1.0,
+              "isUnique": false,
+              "inlineEditable": false,
+              "editor": "Input",
+              "label": "Guests",
+              "isRequired": true,
+              "isRequiredOnPublish": false,
+              "isHalfWidth": false,
+              "isCreateOnly": false,
+              "searchMode": "Default"
+            }
+          },
+          {
+            "name": "price",
+            "isHidden": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "properties": {
+              "fieldType": "Number",
+              "minValue": 0.0,
+              "isUnique": false,
+              "inlineEditable": false,
+              "editor": "Input",
+              "label": "Price per night in EUR",
+              "isRequired": true,
+              "isRequiredOnPublish": false,
+              "isHalfWidth": false,
+              "isCreateOnly": false,
+              "searchMode": "Default"
+            }
+          }
+        ]
+      }
+    ],
+    "previewUrls": {
+      "Website": "http://localhost:3000/api/preview?secret=preview&path=/en/hotels/${data.slug.iv}"
+    },
+    "fieldRules": [],
+    "isPublished": true
+  },
+  "indexes": [],
+  "name": "hotels",
+  "isSingleton": false,
+  "schemaType": "Default"
+}

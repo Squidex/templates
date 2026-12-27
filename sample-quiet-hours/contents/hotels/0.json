@@ -1,0 +1,227 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "hotels",
+      "data": {
+        "name": {
+          "iv": "The Birch Rooms"
+        },
+        "slug": {
+          "iv": "the-birch-rooms"
+        },
+        "place": {
+          "en": "London, England",
+          "de": "London, England"
+        },
+        "summary": {
+          "en": "A former print works with tall windows, pale timber and a lounge you will want to work in.",
+          "de": "Eine ehemalige Druckerei mit hohen Fenstern, hellem Holz und einer Lounge, in der man gern arbeitet."
+        },
+        "description": {
+          "en": "<p>Ink was mixed in this building for ninety years. The steel windows stayed. Behind them are now twenty-four rooms lined with birch.</p><p>The lounge is open to guests all day, with good lamps, large tables and coffee that keeps coming. The river is eight minutes away on foot.</p>",
+          "de": "<p>Neunzig Jahre lang wurde in diesem Haus Druckfarbe gemischt. Die Stahlfenster sind geblieben. Dahinter liegen heute vierundzwanzig Zimmer aus Birkenholz.</p><p>Die Lounge steht Gästen den ganzen Tag offen, mit guten Lampen, großen Tischen und immer frischem Kaffee. Zum Fluss sind es acht Minuten zu Fuß.</p>"
+        },
+        "photos": {
+          "iv": [
+            "f932512c-d747-4264-9af9-df5fc0c2acd0",
+            "2379d616-c9c5-44d2-a149-bcf17ea4371f",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "location": {
+          "iv": {
+            "latitude": 51.5033,
+            "longitude": -0.1003
+          }
+        },
+        "priceFrom": {
+          "iv": 165
+        },
+        "amenities": {
+          "iv": [
+            "breakfast",
+            "dogs"
+          ]
+        },
+        "rooms": {
+          "iv": [
+            {
+              "nameEn": "Small room",
+              "nameDe": "Kleines Zimmer",
+              "size": 16,
+              "guests": 1,
+              "price": 165
+            },
+            {
+              "nameEn": "Window room",
+              "nameDe": "Fensterzimmer",
+              "size": 24,
+              "guests": 2,
+              "price": 220
+            },
+            {
+              "nameEn": "Studio",
+              "nameDe": "Studio",
+              "size": 38,
+              "guests": 3,
+              "price": 310
+            }
+          ]
+        }
+      },
+      "id": "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
+      "status": "Published"
+    },
+    {
+      "schema": "hotels",
+      "data": {
+        "name": {
+          "iv": "Stillwater"
+        },
+        "slug": {
+          "iv": "stillwater"
+        },
+        "place": {
+          "en": "Bregenz, Austria",
+          "de": "Bregenz, Österreich"
+        },
+        "summary": {
+          "en": "A bath house first and a hotel second. The pool opens at six and nobody talks before eight.",
+          "de": "Zuerst Badehaus, dann Hotel. Das Becken öffnet um sechs, und vor acht spricht niemand."
+        },
+        "description": {
+          "en": "<p>The pool is twenty-five metres long, heated to twenty-nine degrees and lit by a single wall of glass. Two saunas and a cold plunge are next door.</p><p>All eighteen rooms are on the upper floor, away from the water and very quiet. The lake is five minutes away if you prefer to swim outside.</p>",
+          "de": "<p>Das Becken ist fünfundzwanzig Meter lang, neunundzwanzig Grad warm und bekommt sein Licht durch eine einzige Glaswand. Nebenan liegen zwei Saunen und ein Kaltbecken.</p><p>Alle achtzehn Zimmer sind im Obergeschoss, weit weg vom Wasser und sehr ruhig. Wer lieber draußen schwimmt, ist in fünf Minuten am See.</p>"
+        },
+        "photos": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+            "6062309e-9b5d-48a3-96c1-475ec8cd403c",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "location": {
+          "iv": {
+            "latitude": 47.5031,
+            "longitude": 9.7471
+          }
+        },
+        "priceFrom": {
+          "iv": 190
+        },
+        "amenities": {
+          "iv": [
+            "breakfast",
+            "parking",
+            "pool",
+            "restaurant",
+            "sauna"
+          ]
+        },
+        "rooms": {
+          "iv": [
+            {
+              "nameEn": "Quiet room",
+              "nameDe": "Ruhiges Zimmer",
+              "size": 22,
+              "guests": 2,
+              "price": 190
+            },
+            {
+              "nameEn": "Garden room",
+              "nameDe": "Gartenzimmer",
+              "size": 30,
+              "guests": 2,
+              "price": 240
+            },
+            {
+              "nameEn": "Bath suite",
+              "nameDe": "Badesuite",
+              "size": 46,
+              "guests": 4,
+              "price": 395
+            }
+          ]
+        }
+      },
+      "id": "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c",
+      "status": "Published"
+    },
+    {
+      "schema": "hotels",
+      "data": {
+        "name": {
+          "iv": "Terrace House"
+        },
+        "slug": {
+          "iv": "terrace-house"
+        },
+        "place": {
+          "en": "Valle de Guadalupe, Mexico",
+          "de": "Valle de Guadalupe, Mexiko"
+        },
+        "summary": {
+          "en": "Twelve timber cabins on a hillside, facing a valley that turns gold at six.",
+          "de": "Zwölf Holzhütten am Hang, mit Blick auf ein Tal, das um sechs Uhr golden wird."
+        },
+        "description": {
+          "en": "<p>The cabins stand far enough apart that you hear the wind before you hear a neighbour. Each one has a deck, a wood stove and no television.</p><p>Breakfast comes to your door in a basket. Dinner is served on the long terrace, where the kitchen cooks over fire with whatever the valley had that morning.</p>",
+          "de": "<p>Die Hütten stehen so weit auseinander, dass man eher den Wind hört als die Nachbarn. Jede hat eine Terrasse, einen Holzofen und keinen Fernseher.</p><p>Das Frühstück kommt im Korb an die Tür. Abends wird auf der langen Terrasse gegessen. Die Küche kocht über dem Feuer, was das Tal am Morgen hergegeben hat.</p>"
+        },
+        "photos": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f",
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "location": {
+          "iv": {
+            "latitude": 32.0945,
+            "longitude": -116.5716
+          }
+        },
+        "priceFrom": {
+          "iv": 210
+        },
+        "amenities": {
+          "iv": [
+            "breakfast",
+            "dogs",
+            "parking",
+            "restaurant"
+          ]
+        },
+        "rooms": {
+          "iv": [
+            {
+              "nameEn": "Hillside cabin",
+              "nameDe": "Hütte am Hang",
+              "size": 28,
+              "guests": 2,
+              "price": 210
+            },
+            {
+              "nameEn": "Corner cabin",
+              "nameDe": "Eckhütte",
+              "size": 34,
+              "guests": 3,
+              "price": 265
+            },
+            {
+              "nameEn": "Family cabin",
+              "nameDe": "Familienhütte",
+              "size": 52,
+              "guests": 5,
+              "price": 380
+            }
+          ]
+        }
+      },
+      "id": "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "hours3",
+  "sourceUrl": "http://localhost:5000/"
+}

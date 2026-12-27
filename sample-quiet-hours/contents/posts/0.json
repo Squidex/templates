@@ -1,0 +1,469 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "What the snow does to sound",
+          "de": "Was der Schnee mit dem Klang macht"
+        },
+        "slug": {
+          "iv": "what-the-snow-does-to-sound"
+        },
+        "summary": {
+          "en": "The first snow in Bregenz makes a quiet house even quieter.",
+          "de": "Der erste Schnee in Bregenz macht ein ruhiges Haus noch ruhiger."
+        },
+        "cover": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        },
+        "category": {
+          "iv": "places"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-12-20T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>This post is a draft. You only see it in the preview.</p>",
+              "schemaName": "text"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Dieser Beitrag ist ein Entwurf. Er ist nur in der Vorschau zu sehen.</p>",
+              "schemaName": "text"
+            }
+          ]
+        }
+      },
+      "id": "cb9afa02-f1bc-4418-a537-bd39bae1e64e",
+      "status": "Draft"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "Ninety years of ink",
+          "de": "Neunzig Jahre Druckfarbe"
+        },
+        "slug": {
+          "iv": "ninety-years-of-ink"
+        },
+        "summary": {
+          "en": "How a print works became The Birch Rooms without losing its windows.",
+          "de": "Wie aus einer Druckerei The Birch Rooms wurde, ohne die Fenster zu verlieren."
+        },
+        "cover": {
+          "iv": [
+            "f932512c-d747-4264-9af9-df5fc0c2acd0"
+          ]
+        },
+        "category": {
+          "iv": "design"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-09-05T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>The architects wanted to replace the windows. They are single-glazed, heavy and hard to open. The builders refused, and the builders were right.</p><h2>Birch, because it is pale</h2><p>Ink had turned every wall dark. Instead of painting over it, the walls were lined with birch, which reflects the light and hides the pipes. A narrow strip of the old wall is still visible behind the reception.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "The lounge today",
+              "images": [
+                "f932512c-d747-4264-9af9-df5fc0c2acd0"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>The lamps</h2><p>They come from the drawing office. Each one was taken apart, cleaned and rewired. Two still squeak, and we decided to leave them alone.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Stay here",
+              "hotels": [
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Die Architekten wollten die Fenster ersetzen. Sie sind einfach verglast, schwer und kaum zu öffnen. Die Handwerker weigerten sich, und sie hatten recht.</p><h2>Birke, weil sie hell ist</h2><p>Die Farbe hatte jede Wand dunkel gemacht. Statt sie zu überstreichen, wurden die Wände mit Birke verkleidet. Das Holz wirft das Licht zurück und versteckt die Leitungen. Hinter der Rezeption ist noch ein schmaler Streifen der alten Wand zu sehen.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "Die Lounge heute",
+              "images": [
+                "f932512c-d747-4264-9af9-df5fc0c2acd0"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>Die Lampen</h2><p>Sie stammen aus dem Zeichenbüro. Jede wurde zerlegt, gereinigt und neu verkabelt. Zwei quietschen noch, und das darf so bleiben.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Hier übernachten",
+              "hotels": [
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ]
+        }
+      },
+      "id": "357faee4-f71b-41e4-b012-93a1f651adaa",
+      "status": "Published"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "A slow walk through Southwark",
+          "de": "Ein langsamer Spaziergang durch Southwark"
+        },
+        "slug": {
+          "iv": "a-slow-walk-through-southwark"
+        },
+        "summary": {
+          "en": "Two hours, one river and no plan. Start at the hotel door and turn left.",
+          "de": "Zwei Stunden, ein Fluss und kein Plan. Von der Hoteltür aus nach links."
+        },
+        "cover": {
+          "iv": [
+            "2379d616-c9c5-44d2-a149-bcf17ea4371f"
+          ]
+        },
+        "category": {
+          "iv": "places"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-08-14T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>Walk towards the river, but take the small streets. They are older than the large ones and have the better bakeries.</p><h2>Three places to stop</h2><ol><li>The garden behind the old school, for the bench under the plane tree.</li><li>The steps down to the water, at low tide only.</li><li>Any café where nobody is wearing headphones.</li></ol><p>Come back when your feet hurt. The lounge has the softer chairs.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Start here",
+              "hotels": [
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Geh Richtung Fluss, aber nimm die kleinen Straßen. Sie sind älter als die großen und haben die besseren Bäckereien.</p><h2>Drei Orte zum Anhalten</h2><ol><li>Der Garten hinter der alten Schule, wegen der Bank unter der Platane.</li><li>Die Treppe hinunter zum Wasser, aber nur bei Ebbe.</li><li>Jedes Café, in dem niemand Kopfhörer trägt.</li></ol><p>Komm zurück, wenn die Füße wehtun. Die Lounge hat die weicheren Sessel.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Hier starten",
+              "hotels": [
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ]
+        }
+      },
+      "id": "50f2ab13-63aa-44a9-8a5f-0275a225ecf3",
+      "status": "Published"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "The first hour of the day",
+          "de": "Die erste Stunde des Tages"
+        },
+        "slug": {
+          "iv": "the-first-hour-of-the-day"
+        },
+        "summary": {
+          "en": "At Stillwater, the pool belongs to the people who get up before the light does.",
+          "de": "In Stillwater gehört das Becken denen, die vor dem Licht aufstehen."
+        },
+        "cover": {
+          "iv": [
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
+          ]
+        },
+        "category": {
+          "iv": "places"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-11-28T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>At six the hall is dark except for the water. Somebody has already folded the towels. You leave your shoes at the door and count your steps to the edge.</p><h2>No talking before eight</h2><p>The rule is written nowhere. New guests notice it within a minute, lower their voices and then stop talking altogether. By the third length you hear only your own breath.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "We never had to put up a sign. The room tells people what to do.",
+              "source": "Night porter, Stillwater",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>When the sun arrives</h2><p>In November it reaches the glass wall at about ten past eight. The timber outside turns orange, then the water does. That is when the kitchen starts the coffee, and the day may begin.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "The pool and the hall next to it",
+              "images": [
+                "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+                "6062309e-9b5d-48a3-96c1-475ec8cd403c"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Swim here",
+              "hotels": [
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Um sechs ist die Halle dunkel, nur das Wasser leuchtet. Die Handtücher sind schon gefaltet. Man lässt die Schuhe an der Tür und zählt die Schritte bis zum Rand.</p><h2>Kein Wort vor acht</h2><p>Die Regel steht nirgends. Neue Gäste merken es nach einer Minute, werden leiser und sagen dann gar nichts mehr. Nach der dritten Bahn hört man nur noch den eigenen Atem.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "Wir mussten nie ein Schild aufhängen. Der Raum sagt den Leuten, was zu tun ist.",
+              "source": "Nachtportier, Stillwater",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "text",
+              "text": "<h2>Wenn die Sonne kommt</h2><p>Im November erreicht sie die Glaswand gegen zehn nach acht. Erst wird das Holz draußen orange, dann das Wasser. Dann setzt die Küche den Kaffee auf, und der Tag darf anfangen.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "gallery",
+              "caption": "Das Becken und die Halle daneben",
+              "images": [
+                "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+                "6062309e-9b5d-48a3-96c1-475ec8cd403c"
+              ],
+              "schemaName": "gallery"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Hier schwimmen",
+              "hotels": [
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ]
+        }
+      },
+      "id": "5d96d11d-8f07-40c2-a570-44ba4327ec0a",
+      "status": "Published"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "Cooking with what the valley has",
+          "de": "Kochen, was das Tal hergibt"
+        },
+        "slug": {
+          "iv": "cooking-with-what-the-valley-has"
+        },
+        "summary": {
+          "en": "There is no printed menu at Terrace House. Here is how dinner gets decided.",
+          "de": "Im Terrace House gibt es keine gedruckte Karte. So entscheidet sich das Abendessen."
+        },
+        "cover": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        },
+        "category": {
+          "iv": "food"
+        },
+        "author": {
+          "iv": [
+            "24b2b66a-62c5-43ac-8743-0e2f980e51e0"
+          ]
+        },
+        "published": {
+          "iv": "2026-10-17T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>Every morning at seven I call three farms. I do not ask for anything. I ask what is ready, and I write it on the kitchen wall.</p><h2>One fire, four dishes</h2><p>Everything is cooked over the same fire. Vegetables go into the embers first, bread is baked at the edge, fish comes last and only for a few minutes.</p><ul><li>Beets from the embers with goat cheese</li><li>Flatbread with olive oil and salt</li><li>Sea bass with burnt lemon</li><li>Figs, when there are figs</li></ul>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "If you know at noon what is for dinner, something went wrong.",
+              "source": "Tomas Reyes",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Have dinner here",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Jeden Morgen um sieben rufe ich drei Höfe an. Ich bestelle nichts. Ich frage, was reif ist, und schreibe es an die Küchenwand.</p><h2>Ein Feuer, vier Gerichte</h2><p>Alles gart über demselben Feuer. Zuerst kommt das Gemüse in die Glut, am Rand backt das Brot, der Fisch kommt zuletzt und nur für ein paar Minuten.</p><ul><li>Rüben aus der Glut mit Ziegenkäse</li><li>Fladenbrot mit Olivenöl und Salz</li><li>Wolfsbarsch mit gerösteter Zitrone</li><li>Feigen, wenn es Feigen gibt</li></ul>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "quote",
+              "text": "Wer mittags weiß, was es abends gibt, hat etwas falsch gemacht.",
+              "source": "Tomas Reyes",
+              "schemaName": "quote"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Hier zu Abend essen",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ]
+        }
+      },
+      "id": "68ce628a-cc8d-4069-ae83-e5822536a50f",
+      "status": "Published"
+    },
+    {
+      "schema": "posts",
+      "data": {
+        "title": {
+          "en": "Why our rooms have no television",
+          "de": "Warum unsere Zimmer keinen Fernseher haben"
+        },
+        "slug": {
+          "iv": "why-our-rooms-have-no-television"
+        },
+        "summary": {
+          "en": "Guests ask about it on the first evening. On the last one, they ask for the book list.",
+          "de": "Am ersten Abend fragen die Gäste danach. Am letzten fragen sie nach der Bücherliste."
+        },
+        "cover": {
+          "iv": [
+            "98360922-82cf-4b54-af21-a280c445c27a"
+          ]
+        },
+        "category": {
+          "iv": "design"
+        },
+        "author": {
+          "iv": [
+            "9a41f95d-ba62-410d-88c4-eb2b1cbc8044"
+          ]
+        },
+        "published": {
+          "iv": "2026-07-02T00:00:00Z"
+        },
+        "body": {
+          "en": [
+            {
+              "schemaId": "text",
+              "text": "<p>We did not remove the televisions to make a point. We removed them because they need the best wall in the room, and that wall is where the bed should be.</p><h2>What we put there instead</h2><p>A lamp you can read by, a shelf at the right height and four books. Take one home if you have not finished it.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "All rooms without a television",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ],
+          "de": [
+            {
+              "schemaId": "text",
+              "text": "<p>Wir haben die Fernseher nicht aus Prinzip entfernt. Sie brauchen die beste Wand im Zimmer, und dort gehört das Bett hin.</p><h2>Was stattdessen dort steht</h2><p>Eine Lampe, bei der man lesen kann, ein Regal in der richtigen Höhe und vier Bücher. Wer eines nicht geschafft hat, nimmt es mit.</p>",
+              "schemaName": "text"
+            },
+            {
+              "schemaId": "hotel-list",
+              "title": "Alle Zimmer ohne Fernseher",
+              "hotels": [
+                "79d75a6b-89c3-4f45-86fd-f1c4d77bba13",
+                "1b298fc7-c54f-4414-8e15-ce5b7196df6b",
+                "3039a2a8-81f0-4cbb-b83a-9bd05d97fe3c"
+              ],
+              "schemaName": "hotel-list"
+            }
+          ]
+        }
+      },
+      "id": "d85ef78a-c35a-4dcb-a107-d95f945c82e7",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "hours3",
+  "sourceUrl": "http://localhost:5000/"
+}

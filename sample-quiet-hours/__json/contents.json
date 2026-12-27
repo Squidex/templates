@@ -1,0 +1,120 @@
+{
+  "title": "ContentsModel",
+  "type": "object",
+  "required": [
+    "contents"
+  ],
+  "properties": {
+    "contents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ContentModel"
+      }
+    },
+    "sourceApp": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "sourceUrl": {
+      "type": [
+        "null",
+        "string"
+      ]
+    }
+  },
+  "definitions": {
+    "ContentModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "data"
+      ],
+      "properties": {
+        "schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data": {
+          "type": "object",
+          "additionalProperties": {
+            "description": "Any."
+          }
+        },
+        "id": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "status": {
+          "type": [
+            "null",
+            "string"
+          ]
+        },
+        "draft": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/ContentDraftModel"
+            }
+          ]
+        },
+        "schedule": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/ContentScheduleModel"
+            }
+          ]
+        }
+      }
+    },
+    "ContentDraftModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "data"
+      ],
+      "properties": {
+        "data": {
+          "type": "object",
+          "additionalProperties": {
+            "description": "Any."
+          }
+        },
+        "status": {
+          "type": [
+            "null",
+            "string"
+          ]
+        }
+      }
+    },
+    "ContentScheduleModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "dueTime"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dueTime": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "./../__json/contents.json",
+  "contents": [
+    {
+      "schema": "authors",
+      "data": {
+        "name": {
+          "iv": "Tomas Reyes"
+        },
+        "role": {
+          "en": "Head of kitchens",
+          "de": "Küchenleitung"
+        }
+      },
+      "id": "24b2b66a-62c5-43ac-8743-0e2f980e51e0",
+      "status": "Published"
+    },
+    {
+      "schema": "authors",
+      "data": {
+        "name": {
+          "iv": "Mara Lindqvist"
+        },
+        "role": {
+          "en": "Editor",
+          "de": "Redakteurin"
+        }
+      },
+      "id": "9a41f95d-ba62-410d-88c4-eb2b1cbc8044",
+      "status": "Published"
+    }
+  ],
+  "sourceApp": "hours3",
+  "sourceUrl": "http://localhost:5000/"
+}

@@ -1,0 +1,119 @@
+{
+  "$schema": "./../__json/assets.json",
+  "assets": [
+    {
+      "id": "6062309e-9b5d-48a3-96c1-475ec8cd403c",
+      "mimeType": "image/jpeg",
+      "fileName": "hall.jpg",
+      "fileHash": "rKoQA+3EcgzbVAZETsFQGDAWFvV4zziukl+/vd+ljik=",
+      "folderPath": "",
+      "slug": "hall.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "Hall with a pointed glass and timber roof",
+        "author": "Road Trip with Raj",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "98360922-82cf-4b54-af21-a280c445c27a",
+      "mimeType": "image/jpeg",
+      "fileName": "room.jpg",
+      "fileHash": "bnC3KmU54/HFNjP7/B7jRQOOkYGRzXozJXNl4Ub8gFg=",
+      "folderPath": "",
+      "slug": "room.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "Bed with a wooden night stand and books",
+        "author": "Boxed Water Is Better",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "2379d616-c9c5-44d2-a149-bcf17ea4371f",
+      "mimeType": "image/jpeg",
+      "fileName": "london.jpg",
+      "fileHash": "dWn5rZloC4nsUFUphMnTrJytY9qNeX4XP2/xFIugogU=",
+      "folderPath": "",
+      "slug": "london.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "View over the roofs of London",
+        "author": "Clifford",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "357ab688-7317-4f45-8158-4615a269aa2f",
+      "mimeType": "image/jpeg",
+      "fileName": "valley.jpg",
+      "fileHash": "FCZMTHjTq97k7SLAGyPk9prl/efN7qANjaRFixhgvrQ=",
+      "folderPath": "",
+      "slug": "valley.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "Sunbeds facing a mountain valley at dusk",
+        "author": "Manuel Moreno",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
+      "mimeType": "image/jpeg",
+      "fileName": "pool.jpg",
+      "fileHash": "kDdrSsxVa+U2AxpsCwU1ORLOTqeCDXVzPPZGqtwXw2g=",
+      "folderPath": "",
+      "slug": "pool.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "Indoor pool behind a grey sofa",
+        "author": "Li Yang",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    },
+    {
+      "id": "f932512c-d747-4264-9af9-df5fc0c2acd0",
+      "mimeType": "image/jpeg",
+      "fileName": "lounge.jpg",
+      "fileHash": "UciGguJWIOQwuVVQhKQar4rHs9OY2QFf0fBdoX8tCuU=",
+      "folderPath": "",
+      "slug": "lounge.jpg",
+      "tags": [
+        "type/jpg",
+        "image",
+        "image/medium"
+      ],
+      "metadata": {
+        "alt": "Lounge with green and grey chairs next to large windows",
+        "author": "Toa Heftiba",
+        "source": "Unsplash"
+      },
+      "isProtected": false
+    }
+  ]
+}

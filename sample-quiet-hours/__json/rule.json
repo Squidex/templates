@@ -1,0 +1,235 @@
+{
+  "title": "RuleModel",
+  "type": "object",
+  "required": [
+    "name",
+    "trigger"
+  ],
+  "properties": {
+    "isEnabled": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger": {
+      "$ref": "#/definitions/RuleTriggerDto"
+    },
+    "action": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/definitions/DynamicRuleAction"
+        }
+      ]
+    },
+    "flow": {
+      "oneOf": [
+        {},
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "RuleTriggerDto": {
+      "type": "object",
+      "x-abstract": true,
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "AssetChangedRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "condition": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Javascript condition when to trigger."
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "CommentRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "condition": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Javascript condition when to trigger."
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "ContentChangedRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "schemas": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The schema settings.",
+          "items": {
+            "$ref": "#/definitions/SchemaCondition"
+          }
+        },
+        "referencedSchemas": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The schema references.",
+          "items": {
+            "$ref": "#/definitions/SchemaCondition"
+          }
+        },
+        "handleAll": {
+          "type": "boolean",
+          "description": "Determines whether the trigger should handle all content changes events."
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "SchemaCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaId"
+      ],
+      "properties": {
+        "schemaId": {
+          "type": "string"
+        },
+        "condition": {
+          "type": [
+            "null",
+            "string"
+          ]
+        }
+      }
+    },
+    "CronJobRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "cronExpression",
+        "value",
+        "triggerType"
+      ],
+      "properties": {
+        "cronExpression": {
+          "type": "string",
+          "description": "The cron expression that defines the interval.",
+          "minLength": 1
+        },
+        "cronTimezone": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The optional timezone."
+        },
+        "value": {
+          "description": "The value sent to the flow."
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "ManualRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "SchemaChangedRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "condition": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Javascript condition when to trigger."
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "UsageRuleTriggerDto": {
+      "type": "object",
+      "required": [
+        "triggerType"
+      ],
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "description": "The number of monthly api calls.",
+          "format": "int32"
+        },
+        "numDays": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The number of days to check or null for the current month.",
+          "format": "int32",
+          "maximum": 30.0,
+          "minimum": 1.0
+        },
+        "triggerType": {
+          "type": "string"
+        }
+      }
+    },
+    "DynamicRuleAction": {
+      "type": "object",
+      "required": [
+        "actionType"
+      ],
+      "properties": {
+        "actionType": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
