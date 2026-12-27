@@ -5,56 +5,75 @@
       "schema": "hotels",
       "data": {
         "name": {
-          "iv": "Jianguo Hotel Qianmen"
+          "iv": "The Birch Rooms"
         },
-        "description": {
-          "iv": "The Jianguo Hotel Qianmen is located near Tiantan Park, just a 10-minute walk from the National Center for the Performing Arts and Tian'anmen Square. Built in 1956 it has old school charm and many rooms still feature high, crown-molded ceilings. A 2012 renovation brought all rooms and services up to modern day scratch and guestrooms come equipped with free Wi-Fi and all the usual amenities required for a comfortable stay."
+        "place": {
+          "iv": "London, England"
         },
-        "rooms": {
-          "iv": 120
+        "summary": {
+          "iv": "A former print works with tall windows, pale timber and a lounge you will want to work in."
         },
-        "minPrice": {
-          "iv": 99
-        },
-        "photos": {
+        "photo": {
           "iv": [
-            "d6636734-d7b6-493a-b300-c05c3cb96b13",
-            "d56adefb-7270-4ece-ad23-cac60b6e643d",
-            "1ce3dfc8-2c05-41c7-a006-219396ea85cf",
-            "f7593c5a-9e99-4a85-b334-30ddfe737c2d"
+            "f932512c-d747-4264-9af9-df5fc0c2acd0"
           ]
+        },
+        "priceFrom": {
+          "iv": 165
         }
       },
-      "id": "7aaee525-a215-4c81-89a1-0e157e5c3462",
+      "id": "5a1f4a0e-6a0b-4d0f-9f35-0d5f4a5d1c01",
       "status": "Published"
     },
     {
       "schema": "hotels",
       "data": {
         "name": {
-          "iv": "Ibis Wembley "
+          "iv": "Stillwater"
         },
-        "description": {
-          "iv": "Ibis London Wembley hotel is in close proximity to Wembley Stadium and Wembley Arena, both just a few minutes’ walk from the hotel. Each of the 210 modern guest rooms have wireless internet and satellite TV. The hotel has excellent local transport connections into central London."
+        "place": {
+          "iv": "Bregenz, Austria"
         },
-        "rooms": {
-          "iv": 1400
+        "summary": {
+          "iv": "A bath house first and a hotel second. The pool opens at six and nobody talks before eight."
         },
-        "minPrice": {
-          "iv": 59
-        },
-        "photos": {
+        "photo": {
           "iv": [
-            "b9407103-2516-4e9b-8b8b-601e77867600",
-            "c9e78e82-a139-4786-b7d0-8404ec16a4cd",
-            "470b0a97-ed3e-42d3-8ea3-c385cebe9616"
+            "b986881f-5160-4aaf-82e0-5be9c1ae1a77"
           ]
+        },
+        "priceFrom": {
+          "iv": 190
         }
       },
-      "id": "c65b545e-f9e2-4496-a981-1335b7eec5aa",
+      "id": "5a1f4a0e-6a0b-4d0f-9f35-0d5f4a5d1c02",
+      "status": "Published"
+    },
+    {
+      "schema": "hotels",
+      "data": {
+        "name": {
+          "iv": "Terrace House"
+        },
+        "place": {
+          "iv": "Valle de Guadalupe, Mexico"
+        },
+        "summary": {
+          "iv": "Twelve timber cabins on a hillside, facing a valley that turns gold at six."
+        },
+        "photo": {
+          "iv": [
+            "357ab688-7317-4f45-8158-4615a269aa2f"
+          ]
+        },
+        "priceFrom": {
+          "iv": 210
+        }
+      },
+      "id": "5a1f4a0e-6a0b-4d0f-9f35-0d5f4a5d1c03",
       "status": "Published"
     }
   ],
-  "sourceApp": "hotels",
-  "sourceUrl": "https://localhost:5001/"
+  "sourceApp": "hours3",
+  "sourceUrl": "http://localhost:5000/"
 }

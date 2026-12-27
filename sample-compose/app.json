@@ -1,0 +1,36 @@
+{
+  "$schema": "./__json/app.json",
+  "clients": {
+    "browser": {
+      "role": "Browser",
+      "name": "Browser",
+      "allowAnonymous": true,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    },
+    "default": {
+      "role": "Owner",
+      "name": "default",
+      "allowAnonymous": false,
+      "apiCallsLimit": 0,
+      "apiTrafficLimit": 0
+    }
+  },
+  "roles": {
+    "Browser": {
+      "permissions": [
+        "contents.hotels.read",
+        "contents.pages.read"
+      ],
+      "properties": {}
+    }
+  },
+  "languages": {
+    "en": {
+      "isMaster": true,
+      "isOptional": false,
+      "fallback": []
+    }
+  },
+  "contributors": {}
+}

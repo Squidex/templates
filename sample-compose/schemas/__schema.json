@@ -24,7 +24,9 @@
           "editor": "Input",
           "isRequired": true,
           "isRequiredOnPublish": false,
-          "isHalfWidth": false
+          "isHalfWidth": false,
+          "isCreateOnly": false,
+          "searchMode": "Default"
         }
       }
     ],

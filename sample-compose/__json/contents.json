@@ -54,6 +54,65 @@
             "null",
             "string"
           ]
+        },
+        "draft": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/ContentDraftModel"
+            }
+          ]
+        },
+        "schedule": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/ContentScheduleModel"
+            }
+          ]
+        }
+      }
+    },
+    "ContentDraftModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "data"
+      ],
+      "properties": {
+        "data": {
+          "type": "object",
+          "additionalProperties": {
+            "description": "Any."
+          }
+        },
+        "status": {
+          "type": [
+            "null",
+            "string"
+          ]
+        }
+      }
+    },
+    "ContentScheduleModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "dueTime"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dueTime": {
+          "type": "string",
+          "format": "date-time"
         }
       }
     }

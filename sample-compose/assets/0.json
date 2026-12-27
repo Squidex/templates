@@ -2,108 +2,117 @@
   "$schema": "./../__json/assets.json",
   "assets": [
     {
-      "id": "1ce3dfc8-2c05-41c7-a006-219396ea85cf",
+      "id": "6062309e-9b5d-48a3-96c1-475ec8cd403c",
       "mimeType": "image/jpeg",
-      "fileName": "artur-lysyuk-xE2GCXZ3a-4-unsplash.jpg",
-      "fileHash": "4Y4ty8qUd+yX7PpreA/kF+5lrYAjqUIqRG0FcgWR3fw=",
+      "fileName": "hall.jpg",
+      "fileHash": "rKoQA+3EcgzbVAZETsFQGDAWFvV4zziukl+/vd+ljik=",
       "folderPath": "",
-      "slug": "artur-lysyuk-xe2gcxz3a-4-unsplash.jpg",
+      "slug": "hall.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
+      "metadata": {
+        "alt": "Hall with a pointed glass and timber roof",
+        "author": "Road Trip with Raj",
+        "source": "Unsplash"
+      },
       "isProtected": false
     },
     {
-      "id": "470b0a97-ed3e-42d3-8ea3-c385cebe9616",
+      "id": "98360922-82cf-4b54-af21-a280c445c27a",
       "mimeType": "image/jpeg",
-      "fileName": "toa-heftiba-FV3GConVSss-unsplash.jpg",
-      "fileHash": "sgNPCo7wPivkVKthRqsfpFVJOZjK89gYfmCsTdmmtZI=",
+      "fileName": "room.jpg",
+      "fileHash": "bnC3KmU54/HFNjP7/B7jRQOOkYGRzXozJXNl4Ub8gFg=",
       "folderPath": "",
-      "slug": "toa-heftiba-fv3gconvsss-unsplash.jpg",
+      "slug": "room.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
+      "metadata": {
+        "alt": "Bed with a wooden night stand and books",
+        "author": "Boxed Water Is Better",
+        "source": "Unsplash"
+      },
       "isProtected": false
     },
     {
-      "id": "b9407103-2516-4e9b-8b8b-601e77867600",
+      "id": "2379d616-c9c5-44d2-a149-bcf17ea4371f",
       "mimeType": "image/jpeg",
-      "fileName": "clifford-fD5YvKzqFEg-unsplash.jpg",
-      "fileHash": "trVz0fwOrmq4wZ7IjKbYjmghxc0D25fHVharzAZDmFE=",
+      "fileName": "london.jpg",
+      "fileHash": "dWn5rZloC4nsUFUphMnTrJytY9qNeX4XP2/xFIugogU=",
       "folderPath": "",
-      "slug": "clifford-fd5yvkzqfeg-unsplash.jpg",
+      "slug": "london.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
+      "metadata": {
+        "alt": "View over the roofs of London",
+        "author": "Clifford",
+        "source": "Unsplash"
+      },
       "isProtected": false
     },
     {
-      "id": "c9e78e82-a139-4786-b7d0-8404ec16a4cd",
+      "id": "357ab688-7317-4f45-8158-4615a269aa2f",
       "mimeType": "image/jpeg",
-      "fileName": "manuel-moreno-DGa0LQ0yDPc-unsplash.jpg",
-      "fileHash": "NG/A1Y5El/N6BdOUgkDauQkc2t464wrD/a2MPCy1BOA=",
+      "fileName": "valley.jpg",
+      "fileHash": "FCZMTHjTq97k7SLAGyPk9prl/efN7qANjaRFixhgvrQ=",
       "folderPath": "",
-      "slug": "manuel-moreno-dga0lq0ydpc-unsplash.jpg",
+      "slug": "valley.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
+      "metadata": {
+        "alt": "Sunbeds facing a mountain valley at dusk",
+        "author": "Manuel Moreno",
+        "source": "Unsplash"
+      },
       "isProtected": false
     },
     {
-      "id": "d56adefb-7270-4ece-ad23-cac60b6e643d",
+      "id": "b986881f-5160-4aaf-82e0-5be9c1ae1a77",
       "mimeType": "image/jpeg",
-      "fileName": "li-yang-a8iCZvtrHpQ-unsplash.jpg",
-      "fileHash": "QkLedCAufWYGMCTS/mf4D9SpQK0zMT7E4c59IlHD3vs=",
+      "fileName": "pool.jpg",
+      "fileHash": "kDdrSsxVa+U2AxpsCwU1ORLOTqeCDXVzPPZGqtwXw2g=",
       "folderPath": "",
-      "slug": "li-yang-a8iczvtrhpq-unsplash.jpg",
+      "slug": "pool.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
+      "metadata": {
+        "alt": "Indoor pool behind a grey sofa",
+        "author": "Li Yang",
+        "source": "Unsplash"
+      },
       "isProtected": false
     },
     {
-      "id": "d6636734-d7b6-493a-b300-c05c3cb96b13",
+      "id": "f932512c-d747-4264-9af9-df5fc0c2acd0",
       "mimeType": "image/jpeg",
-      "fileName": "road-trip-with-raj-NxHROuJcKNA-unsplash.jpg",
-      "fileHash": "A/cJCTIxIoQuJmdl/QouHQOaWDr3HFIIMgj9TYNwsWQ=",
+      "fileName": "lounge.jpg",
+      "fileHash": "UciGguJWIOQwuVVQhKQar4rHs9OY2QFf0fBdoX8tCuU=",
       "folderPath": "",
-      "slug": "road-trip-with-raj-nxhroujckna-unsplash.jpg",
+      "slug": "lounge.jpg",
       "tags": [
         "type/jpg",
         "image",
         "image/medium"
       ],
-      "metadata": {},
-      "isProtected": false
-    },
-    {
-      "id": "f7593c5a-9e99-4a85-b334-30ddfe737c2d",
-      "mimeType": "image/jpeg",
-      "fileName": "boxed-water-is-better-X5UrOwSCYYI-unsplash.jpg",
-      "fileHash": "FUr9oeEe/ztYWkkd7iNQqKo6/rZUQ2B6JjOcK8JDdr4=",
-      "folderPath": "",
-      "slug": "boxed-water-is-better-x5urowscyyi-unsplash.jpg",
-      "tags": [
-        "type/jpg",
-        "image",
-        "image/medium"
-      ],
-      "metadata": {},
+      "metadata": {
+        "alt": "Lounge with green and grey chairs next to large windows",
+        "author": "Toa Heftiba",
+        "source": "Unsplash"
+      },
       "isProtected": false
     }
   ]

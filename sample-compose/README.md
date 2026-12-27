@@ -1,10 +1,6 @@
-# Export 11/29/2022 4:24:30 PM
+# Export 12/27/2026 5:06:38 PM
 
-This sample demonstrates how to use React-Page with Squidex
-
-Source code for this sample is available under: 
-
-* [React](https://github.com/Squidex/squidex-samples/tree/master/old/react/sample-compose)
+--- Describe your export here ---
 
 Usage
 
@@ -21,25 +17,47 @@ sq sync in <PATH_TO_THIS_FOLDER
 
 ## App
 
+### Clients
+
+2 client(s).
+
+| Name    | Label   | Role    |
+| ------- | ------- | ------- |
+| browser | Browser | Browser |
+| default | default | Owner   |
+
+### Roles
+
+1 role(s).
+
+| Name    | Permissions |
+| ------- | ----------- |
+| Browser | 2           |
+
+### Languages
+
+1 language(s).
+
+| Code | Master |
+| ---- | ------ |
+| en   | y      |
+
 ## AssetFolders
 
 0 asset folder(s).
 
 ## Assets
 
-7 asset(s).
+6 asset(s).
 
 ## Contents
 
 6 content(s).
 
-| Schema        | Counts |
-| ------------- | ------ |
-| destination   | 1      |
-| hotels        | 2      |
-| landing-pages | 1      |
-| pages         | 1      |
-| posts         | 1      |
+| Schema | Counts |
+| ------ | ------ |
+| hotels | 3      |
+| pages  | 3      |
 
 ## Rules
 
@@ -47,20 +65,14 @@ sq sync in <PATH_TO_THIS_FOLDER
 
 ## Schemas
 
-6 schema(s).
+2 schema(s).
 
-| Schema        | Type    | Fields |
-| ------------- | ------- | ------ |
-| destination   | Default | 2      |
-| hotels        | Default | 5      |
-| landing-pages | Default | 4      |
-| pages         | Default | 3      |
-| posts         | Default | 3      |
-| test          | Default | 1      |
+| Schema | Type    | Fields |
+| ------ | ------- | ------ |
+| hotels | Default | 5      |
+| pages  | Default | 6      |
 
 ## Workflows
 
 0 workflow(s).
-
-Logo: [Logo](../_images/add-template.svg)
 

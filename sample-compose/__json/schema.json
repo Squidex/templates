@@ -13,6 +13,15 @@
     },
     "schema": {
       "$ref": "#/definitions/SynchronizeSchemaDto"
+    },
+    "indexes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "#/definitions/CreateIndexDto"
+      }
     }
   },
   "definitions": {
@@ -170,9 +179,33 @@
           ],
           "description": "The url to the editor plugin."
         },
+        "contentsEditorUrl": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The url to the editor plugin."
+        },
+        "contentsListUrl": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The url to the content list plugin."
+        },
         "validateOnPublish": {
           "type": "boolean",
           "description": "True to validate the content items on publish."
+        },
+        "searchFields": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The fields for automation processes.",
+          "items": {
+            "type": "string"
+          }
         },
         "tags": {
           "type": [
@@ -231,6 +264,13 @@
             "string"
           ],
           "description": "The script that is executed when change a content status."
+        },
+        "index": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The script that is executed when a content is indexed for the full text search."
         }
       }
     },
@@ -333,6 +373,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -350,10 +394,42 @@
             "type": "string"
           }
         },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
+          "items": {
+            "type": "string"
+          }
+        },
         "fieldType": {
           "type": "string"
         }
       }
+    },
+    "FieldSearchMode": {
+      "type": "string",
+      "description": "",
+      "x-enumNames": [
+        "Default",
+        "Title",
+        "Exclude"
+      ],
+      "enum": [
+        "Default",
+        "Title",
+        "Exclude"
+      ]
     },
     "ArrayFieldPropertiesDto": {
       "type": "object",
@@ -400,6 +476,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -413,6 +493,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -433,6 +531,14 @@
           "description": "The maximum allowed items for the field value.",
           "format": "int32"
         },
+        "calculatedDefaultValue": {
+          "description": "The calculated default value for the field value.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/ArrayCalculatedDefaultValue"
+            }
+          ]
+        },
         "uniqueFields": {
           "type": [
             "array",
@@ -447,6 +553,18 @@
           "type": "string"
         }
       }
+    },
+    "ArrayCalculatedDefaultValue": {
+      "type": "string",
+      "description": "",
+      "x-enumNames": [
+        "EmptyArray",
+        "Null"
+      ],
+      "enum": [
+        "EmptyArray",
+        "Null"
+      ]
     },
     "AssetsFieldPropertiesDto": {
       "type": "object",
@@ -493,6 +611,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -506,6 +628,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -545,6 +685,13 @@
             "string"
           ],
           "description": "The initial id to the folder."
+        },
+        "previewFormat": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The preview format."
         },
         "minItems": {
           "type": [
@@ -751,6 +898,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -764,6 +915,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -864,6 +1033,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -877,6 +1050,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -941,6 +1132,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -954,6 +1149,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -973,6 +1186,14 @@
           ],
           "description": "The maximum allowed items for the field value.",
           "format": "int32"
+        },
+        "calculatedDefaultValue": {
+          "description": "The calculated default value for the field value.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/ArrayCalculatedDefaultValue"
+            }
+          ]
         },
         "schemaIds": {
           "type": [
@@ -1044,6 +1265,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1057,6 +1282,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1200,6 +1443,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1213,6 +1460,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1285,6 +1550,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1298,6 +1567,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1359,6 +1646,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1372,6 +1663,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1508,6 +1817,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1521,6 +1834,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1574,6 +1905,13 @@
           "type": "boolean",
           "description": "True when all references must be published."
         },
+        "query": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The initial query that is applied in the UI."
+        },
         "editor": {
           "description": "The editor that is used to manage this field.",
           "oneOf": [
@@ -1605,15 +1943,181 @@
         "Dropdown",
         "Tags",
         "Checkboxes",
-        "Input"
+        "Input",
+        "Radio"
       ],
       "enum": [
         "List",
         "Dropdown",
         "Tags",
         "Checkboxes",
-        "Input"
+        "Input",
+        "Radio"
       ]
+    },
+    "RichTextFieldPropertiesDto": {
+      "type": "object",
+      "required": [
+        "fieldType"
+      ],
+      "properties": {
+        "label": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Optional label for the editor.",
+          "maxLength": 100,
+          "minLength": 0
+        },
+        "hints": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Hints to describe the field.",
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        "placeholder": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Placeholder to show when no value has been entered.",
+          "maxLength": 100,
+          "minLength": 0
+        },
+        "isRequired": {
+          "type": "boolean",
+          "description": "Indicates if the field is required."
+        },
+        "isRequiredOnPublish": {
+          "type": "boolean",
+          "description": "Indicates if the field is required when publishing."
+        },
+        "isHalfWidth": {
+          "type": "boolean",
+          "description": "Indicates if the field should be rendered with half width only."
+        },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
+        "editorUrl": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Optional url to the editor."
+        },
+        "tags": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "folderId": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The initial id to the folder when the control supports file uploads."
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The minimum allowed length for the field value.",
+          "format": "int32"
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The maximum allowed length for the field value.",
+          "format": "int32"
+        },
+        "minCharacters": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The minimum allowed of normal characters for the field value.",
+          "format": "int32"
+        },
+        "maxCharacters": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The maximum allowed of normal characters for the field value.",
+          "format": "int32"
+        },
+        "minWords": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The minimum allowed number of words for the field value.",
+          "format": "int32"
+        },
+        "maxWords": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The maximum allowed number of words for the field value.",
+          "format": "int32"
+        },
+        "classNames": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The class names for the editor.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "schemaIds": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The allowed schema ids that can be embedded.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fieldType": {
+          "type": "string"
+        }
+      }
     },
     "StringFieldPropertiesDto": {
       "type": "object",
@@ -1660,6 +2164,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1673,6 +2181,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -1763,6 +2289,16 @@
           ],
           "description": "The maximum allowed number of words for the field value.",
           "format": "int32"
+        },
+        "classNames": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The class names for the editor.",
+          "items": {
+            "type": "string"
+          }
         },
         "allowedValues": {
           "type": [
@@ -1912,6 +2448,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -1925,6 +2465,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -2052,6 +2610,10 @@
           "type": "boolean",
           "description": "Indicates if the field should be rendered with half width only."
         },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
         "editorUrl": {
           "type": [
             "null",
@@ -2065,6 +2627,24 @@
             "null"
           ],
           "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
           "items": {
             "type": "string"
           }
@@ -2091,6 +2671,102 @@
       "enum": [
         "Separator"
       ]
+    },
+    "UserInfoFieldPropertiesDto": {
+      "type": "object",
+      "required": [
+        "fieldType"
+      ],
+      "properties": {
+        "label": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Optional label for the editor.",
+          "maxLength": 100,
+          "minLength": 0
+        },
+        "hints": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Hints to describe the field.",
+          "maxLength": 1000,
+          "minLength": 0
+        },
+        "placeholder": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Placeholder to show when no value has been entered.",
+          "maxLength": 100,
+          "minLength": 0
+        },
+        "isRequired": {
+          "type": "boolean",
+          "description": "Indicates if the field is required."
+        },
+        "isRequiredOnPublish": {
+          "type": "boolean",
+          "description": "Indicates if the field is required when publishing."
+        },
+        "isHalfWidth": {
+          "type": "boolean",
+          "description": "Indicates if the field should be rendered with half width only."
+        },
+        "isCreateOnly": {
+          "type": "boolean",
+          "description": "Indicates if the field can only be created and not modified."
+        },
+        "editorUrl": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Optional url to the editor."
+        },
+        "tags": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Tags for automation processes.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchMode": {
+          "description": "Defines how the field is used for the full text search.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/FieldSearchMode"
+            }
+          ]
+        },
+        "searchPaths": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Optional paths to the values that are indexed for the full text search, e.g. 'items.label'.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "defaultRole": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "The role to create a default value."
+        },
+        "fieldType": {
+          "type": "string"
+        }
+      }
     },
     "UpsertSchemaNestedFieldDto": {
       "type": "object",
@@ -2170,6 +2846,57 @@
         "Disable",
         "Hide",
         "Require"
+      ]
+    },
+    "CreateIndexDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fields"
+      ],
+      "properties": {
+        "fields": {
+          "type": "array",
+          "description": "The index fields.",
+          "items": {
+            "$ref": "#/definitions/IndexFieldDto"
+          }
+        }
+      }
+    },
+    "IndexFieldDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "order"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the field.",
+          "minLength": 1
+        },
+        "order": {
+          "description": "The sort order of the field.",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/SortOrder"
+            }
+          ]
+        }
+      }
+    },
+    "SortOrder": {
+      "type": "string",
+      "description": "",
+      "x-enumNames": [
+        "Ascending",
+        "Descending"
+      ],
+      "enum": [
+        "Ascending",
+        "Descending"
       ]
     }
   }
