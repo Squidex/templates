@@ -118,7 +118,7 @@ The photos are from [Unsplash](https://unsplash.com): Boxed Water Is Better (roo
 
 | Name                   | Trigger        | Action  |
 | ---------------------- | -------------- | ------- |
-| Answer booking request | ContentChanged | Email   |
+| Answer booking request | ContentChanged | If      |
 | Update website         | ContentChanged | Webhook |
 
 ## Schemas

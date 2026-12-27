@@ -4,17 +4,24 @@
   "name": "Answer booking request",
   "trigger": {
     "triggerType": "ContentChanged",
-    "schemas": [
-      {
-        "schemaId": "booking-requests",
-        "condition": "event.type == 'StatusChanged' && (event.status == 'Confirmed' || event.status == 'Declined')"
-      }
-    ],
-    "handleAll": false
+    "schemas": [],
+    "handleAll": true
   },
   "flow": {
-    "initialStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e02",
+    "initialStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e03",
     "steps": {
+      "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e03": {
+        "step": {
+          "stepType": "If",
+          "branches": [
+            {
+              "condition": "event.schemaId.name == 'booking-requests' && event.type == 'StatusChanged' && (event.status == 'Confirmed' || event.status == 'Declined')",
+              "nextStepId": "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e02"
+            }
+          ]
+        },
+        "ignoreError": false
+      },
       "b5d1c3a0-7a52-4f4e-9d5e-2f8f0a1c7e02": {
         "step": {
           "stepType": "Email",
